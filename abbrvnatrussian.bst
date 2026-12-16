@@ -158,14 +158,22 @@ FUNCTION {presort}
 }
 
 FUNCTION {format.first.author.inverted}
-{ author empty$
-    { editor empty$
-        { "" }
-        { editor #1 "{vv~}{ll}{, jj}{, ff}" format.name$ }
-      if$
-    }
-    { author #1 "{vv~}{ll}{, jj}{, ff}" format.name$ }
-  if$
+{ author empty$ { editor } { author } if$ 's :=
+  "" 't :=
+  #1 'nameptr :=
+  s num.names$ 'numnames :=
+  numnames 'namesleft :=
+  { namesleft #0 > }
+  { s nameptr "{vv~}{ll}{, jj}{, ff}" format.name$ 'name :=
+    nameptr #1 >
+      { t "; " * name * 't := }
+      { name 't := }
+    if$
+    nameptr #1 + 'nameptr :=
+    namesleft #1 - 'namesleft :=
+  }
+  while$
+  t
 }
 
 FUNCTION {format.names.direct}
@@ -319,6 +327,10 @@ FUNCTION {incollection}
   write.title.italic
   booktitle empty$ not { " // " write$ booktitle write$ } { } if$
   format.editors.resp 't := t empty$ not { t write$ } { } if$
+  edition empty$ not
+    { new.block edition write$ "-е изд" write$ } { } if$
+  volume empty$ not
+    { new.block "Т.~" write$ volume write$ } { } if$
   format.pubinfo 't := t empty$ not { new.block t write$ } { } if$
   pages empty$ not { new.block "С.~" write$ pages write$ } { } if$
   format.doi 't := t empty$ not { new.block t write$ } { } if$
