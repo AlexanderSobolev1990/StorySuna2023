@@ -31,3 +31,24 @@ texlive
 mkdir build && cd build && cmake .. && make
 ```
 После чего в директории /output появится конечный pdf файл.
+
+Экранная версия:
+
+```bash
+./build_screen.sh
+```
+
+Дополнительно нужны Ghostscript (`gs`), `pdftotext` (пакет `poppler-utils`) и Python 3.
+Скрипт сравнивает текст до и после сжатия. При несовпадении повторяет обработку
+старым интерпретатором Ghostscript; итоговый файл в `output` заменяется только
+после успешной проверки текста.
+
+Версия PDF/X-1a:
+
+```bash
+./build_pdfx.sh
+```
+
+Дополнительно нужны Python 3 и Pillow (`python3-pil`). Успешная сборка не заменяет
+проверку соответствия PDF/X в программе предпечатного контроля.
+[veraPDF](https://docs.verapdf.org/validation/) проверяет PDF/A и PDF/UA.

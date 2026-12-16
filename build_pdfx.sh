@@ -12,15 +12,31 @@ JOB_NAME="main_x1a"
 
 need_cmd xelatex
 need_cmd bibtexu
-need_cmd mogrify
+need_cmd python3
+python3 -c 'from PIL import Image'
 
 mkdir -p "$BUILD_DIR" "$OUTPUT_DIR"
 rm -rf "$PDFX_PICTURES_DIR"
 mkdir -p "$PDFX_PICTURES_DIR"
 cp -a "$ROOT_DIR/pictures/disign" "$PDFX_PICTURES_DIR/"
 cp -a "$ROOT_DIR/pictures/linographs_150dpi" "$PDFX_PICTURES_DIR/"
-find "$PDFX_PICTURES_DIR" -type f -iname '*.png' \
-	-exec mogrify -colorspace Gray -background white -alpha remove -alpha off +profile icc {} +
+# Prepare opaque grayscale copies without ImageMagick's 16K dimension limit.
+python3 - "$PDFX_PICTURES_DIR" <<'PY'
+import sys
+from pathlib import Path
+from PIL import Image
+
+for path in sorted(Path(sys.argv[1]).rglob("*")):
+    if not path.is_file() or path.suffix.lower() != ".png":
+        continue
+    with Image.open(path) as image:
+        rgba = image.convert("RGBA")
+        background = Image.new("RGBA", rgba.size, "white")
+        background.alpha_composite(rgba)
+        gray = background.convert("L")
+        options = {"dpi": image.info["dpi"]} if "dpi" in image.info else {}
+        gray.save(path, format="PNG", **options)
+PY
 
 # Копируем исходный .tex файл в папку сборки, чтобы xelatex его увидел
 cp "$ROOT_DIR/$JOB_NAME.tex" "$BUILD_DIR/"
@@ -54,8 +70,5 @@ run_xelatex
 cp "$BUILD_DIR/$JOB_NAME.pdf" "$OUTPUT_PDF"
 printf 'PDF/X build written to %s\n' "$OUTPUT_PDF"
 
-if command -v verapdf >/dev/null 2>&1; then
-	verapdf "$OUTPUT_PDF"
-else
-	printf 'PDF/X validation skipped: verapdf not found\n'
-fi
+# veraPDF validates PDF/A and PDF/UA, not PDF/X.
+printf 'PDF/X conformance is not validated by this script; use a PDF/X preflight tool.\n'

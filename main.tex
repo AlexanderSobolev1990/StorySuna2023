@@ -9,7 +9,7 @@
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \listfiles
-\documentclass[headings=chapterprefix,a5paper]{book}
+\documentclass[a5paper]{book}
 \ifdefined\StorySunaPDFX
 	\PassOptionsToPackage{monochrome}{xcolor}
 	\usepackage[x-1a3]{pdfx}
@@ -27,7 +27,6 @@
 \usepackage{amsmath}
 \usepackage{gensymb} % Для знака градусаo.ttf}							
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\usepackage{cite}
 \usepackage{pstricks}
 \usepackage{psvectorian}
 \usepackage{fontspec}
@@ -586,6 +585,13 @@ SmallCapsFeatures={Numbers=OldStyle}]{NewCMMono10-Regular.otf}
 
 \begingroup
 \RaggedRight
+\interlinepenalty=10000
+\renewcommand{\bibpreamble}{}
+
+\titleformat{\chapter}[display]
+{\normalfont\Huge\bfseries}{}{0pt}{}
+\titlespacing*{\chapter}{0pt}{20pt}{30pt}
+
 \bibliographystyle{abbrvnatrussian}
 \bibliography{bibliography}
 \endgroup

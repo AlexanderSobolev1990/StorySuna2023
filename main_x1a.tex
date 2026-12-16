@@ -1,3 +1,18 @@
 % PDF/X-1a entry point. Edit the book in main.tex.
 \def\StorySunaPDFX{}
+% This book has no bleed: its trim size is the full A5 page.
+% Override pdfx's default inset TrimBox using the actual paper dimensions.
+\ExplSyntaxOn
+\cs_new:Npn \StorySunaPDFXPageBox
+  { 0~0~\dim_to_decimal_in_bp:n {\paperwidth}~
+        \dim_to_decimal_in_bp:n {\paperheight} }
+\AddToHook{shipout/foreground}{
+  \special{pdf:put~@thispage~<<
+    /MediaBox~[\StorySunaPDFXPageBox]
+    /CropBox~[\StorySunaPDFXPageBox]
+    /BleedBox~[\StorySunaPDFXPageBox]
+    /TrimBox~[\StorySunaPDFXPageBox]
+  >>}
+}
+\ExplSyntaxOff
 \input{main.tex}
