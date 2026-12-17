@@ -26,11 +26,14 @@ texlive
 
 # Build instructions
 
-В терминале набрать:
+Обычная версия без очистки каталога сборки:
+
+```bash
+./build.sh
 ```
-mkdir build && cd build && cmake .. && make
-```
-После чего в директории /output появится конечный pdf файл.
+
+Для полной пересборки с очисткой используйте `./rebuild.sh`.
+Готовый PDF появится в директории `output`.
 
 Экранная версия:
 
@@ -52,3 +55,12 @@ mkdir build && cd build && cmake .. && make
 Дополнительно нужны Python 3 и Pillow (`python3-pil`). Успешная сборка не заменяет
 проверку соответствия PDF/X в программе предпечатного контроля.
 [veraPDF](https://docs.verapdf.org/validation/) проверяет PDF/A и PDF/UA.
+
+Все три версии последовательно:
+
+```bash
+./build_all.sh
+```
+
+Скрипт запускает `build.sh`, `build_screen.sh`, затем `build_pdfx.sh`.
+При ошибке следующая сборка не запускается.
