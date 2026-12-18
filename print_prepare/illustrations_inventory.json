@@ -1,0 +1,3820 @@
+{
+  "date": "2026-12-18",
+  "git_commit": "85db1cf987b2c0b00f9b2feda736d29167242e3a",
+  "pdf": "output/StorySuna2023_Sobolev_normal.pdf",
+  "pdf_sha256": "fb6d07afa1de09130fa459940d0ead16cf3c3b47f8618b52678a3e2b4cb0346b",
+  "pdf_bytes": 279969169,
+  "pdf_created": "D:20261218151213+03'00'",
+  "page_count": 304,
+  "unique_raster_files": 75,
+  "raster_placements": 90,
+  "active_source_file_hashes": {
+    "main.tex": "93b8b8ae3f9423d009c8b3f5d6207f9fe5346922e222b3c33c7ed400c149aaba",
+    "coordsvalues.tex": "4d0f556c6fadc3fc26e1e3be4db83d1f641f22f37487d64744adead1d2cce67a",
+    "titlepage.tex": "661889557470126c9e2df4b4c376298326196cb60268fa394a3fea315b64f2c3",
+    "typograph.tex": "0eaf74064e9cccdaebd0869f2d322d21d0e9f1133230db93fc5b9d7e991cd126",
+    "annotation.tex": "50ccca5521cfcadcf6057503a8de7aa9977a1e0cc49e8ae432897ab7837e609e",
+    "посвящается.tex": "593e7babfcfebf2a258834a6d113ea0802348fc8152a00206d9a7a8b79536897",
+    "prolog.tex": "bb431bf7d94d57311bf191366ad25276e3dbee60f62349b28c75af6164abe5e1",
+    "суна2023/антарктида.tex": "934c23551e77b771ee497d99b9e25744e89abc1d713d5d4a5d9031e205699ff1",
+    "суна2023/платье.tex": "e80c1406fab6455137d7cc0cd766bc8b86d05b251b09c266060a6b81c5253508",
+    "суна2023/пивотека.tex": "a34068a9ec782d1efbfb9b54fa754405f3756ae9d83455b0e0a13971d2bf3948",
+    "суна2023/заброска.tex": "373bd2f73029f83d52e5f22c0e8c86e184a95396e764915cf8cccdda3f02418e",
+    "суна2023/ладога.tex": "637859a55fb49db5fc668382e4aaf43a86d341e830fe7d0349ef4ef34e8c323e",
+    "суна2023/паджерик.tex": "06597e0532f6ef5f7a2e6f4ae5ec78b6cd2803da24c010af664ffb7867ef4dcf",
+    "суна2023/венеция.tex": "0e38f5922b4417bac34216b18a4bde157e3a308a02ba146136b099e67a4bd2b2",
+    "суна2023/мярандукса.tex": "ef2a64eaa27659d899e045b6a7401a6e1c397b4d0a2f0228e8f53bb1117916e2",
+    "суна2023/нурмис.tex": "51959778a9562146a717c557e9df28167bda53b393b2bc9f0732a0e8fbe086c4",
+    "суна2023/линдозеро.tex": "8fd78c4d695a51f26f9cc868ce78ed8f7631e546065ba5f8b7a26a20d68d6eaf",
+    "суна2023/пороги.tex": "c94fcb42ac30ba9d45def479ce9139234511aafd32b978c767fadb46bedb02b2",
+    "суна2023/черанга.tex": "61e5b833f33fd0cbc2778646fe29f325ce7c42cdffa1390079b49240d49d9235",
+    "суна2023/лавалампи.tex": "b214456824536044c2d39b15d4533c55c6a0c5f5b394649dc79362443e025802",
+    "суна2023/вмордувинд.tex": "3ce28fe3fde3f81e8985dbd231fe2fe35ad0fb9717f4fe44fb2eed0241f0e512",
+    "суна2023/выброска.tex": "c44d06f4e77a12c9362e77ee5965afec9d5e422edf9afaa762927a654e7e8b87",
+    "epilog.tex": "dfd5d5facee5b525edea48835001f05cf4bed206c8c4189a147df2d8230579c0",
+    "coordinates.tex": "d47eb690fee09d513c2d8a513b8375d30f1a42ecce1a759dce2e7f56f6592319",
+    "lastpage.tex": "dd10f90e667e438cf96484a3549c2780692207b4f84e6098a571863c0297e06d"
+  },
+  "source_matches_build": {
+    "main.tex": true,
+    "coordsvalues.tex": true,
+    "titlepage.tex": true,
+    "typograph.tex": true,
+    "annotation.tex": true,
+    "посвящается.tex": true,
+    "prolog.tex": true,
+    "суна2023/антарктида.tex": true,
+    "суна2023/платье.tex": true,
+    "суна2023/пивотека.tex": true,
+    "суна2023/заброска.tex": true,
+    "суна2023/ладога.tex": true,
+    "суна2023/паджерик.tex": true,
+    "суна2023/венеция.tex": true,
+    "суна2023/мярандукса.tex": true,
+    "суна2023/нурмис.tex": true,
+    "суна2023/линдозеро.tex": true,
+    "суна2023/пороги.tex": true,
+    "суна2023/черанга.tex": true,
+    "суна2023/лавалампи.tex": true,
+    "суна2023/вмордувинд.tex": true,
+    "суна2023/выброска.tex": true,
+    "epilog.tex": true,
+    "coordinates.tex": true,
+    "lastpage.tex": true
+  },
+  "images": [
+    {
+      "file": "pictures/disign/__karjala_black.png",
+      "name": "__karjala_black.png",
+      "width_px": 9780,
+      "height_px": 1330,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        89.9922,
+        89.9922
+      ],
+      "bytes": 134370,
+      "sha256": "9efeae274c160990e2846e3f51b9b079b79997cd939a49bbe7040d4eb2c52f4d",
+      "ratio_exact": "978:133",
+      "calls": [
+        {
+          "file": "titlepage.tex",
+          "line": 20,
+          "argument": "__karjala_black",
+          "options": "scale=0.042",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/disign/__karjala_black.png"
+        },
+        {
+          "file": "titlepage.tex",
+          "line": 32,
+          "argument": "__karjala_black",
+          "options": "scale=0.042",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/disign/__karjala_black.png"
+        }
+      ],
+      "tex_spec": "scale=0.042",
+      "scale_only": true,
+      "scale": 0.042,
+      "id": "I01"
+    },
+    {
+      "file": "pictures/disign/__maska_black.png",
+      "name": "__maska_black.png",
+      "width_px": 302,
+      "height_px": 208,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        72.009,
+        72.009
+      ],
+      "bytes": 8216,
+      "sha256": "3559abacb0bda50ca8d3facce532c69058667294bd0507f95f6b5c75a0873c65",
+      "ratio_exact": "151:104",
+      "calls": [
+        {
+          "file": "titlepage.tex",
+          "line": 67,
+          "argument": "__maska_black",
+          "options": "scale=0.13",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/disign/__maska_black.png"
+        }
+      ],
+      "tex_spec": "scale=0.13",
+      "scale_only": true,
+      "scale": 0.13,
+      "id": "I02"
+    },
+    {
+      "file": "pictures/linographs_150dpi/pine3.png",
+      "name": "pine3.png",
+      "width_px": 1537,
+      "height_px": 1023,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        72.009,
+        72.009
+      ],
+      "bytes": 1269954,
+      "sha256": "772b806a9f805948f7832e99dd9bdb13866a9f8ee70c6fffbf25a6fc37dd5a8d",
+      "ratio_exact": "1537:1023",
+      "calls": [
+        {
+          "file": "annotation.tex",
+          "line": 76,
+          "argument": "pine3",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/pine3.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I03"
+    },
+    {
+      "file": "pictures/linographs_150dpi/pine_branch_transparent_3.png",
+      "name": "pine_branch_transparent_3.png",
+      "width_px": 984,
+      "height_px": 1360,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        299.9994,
+        299.9994
+      ],
+      "bytes": 560226,
+      "sha256": "2c236c8c5f7451930b821c12cfb23428ec5fe0a99fa30e3bc706b1ab942b5e9e",
+      "ratio_exact": "123:170",
+      "calls": [
+        {
+          "file": "main.tex",
+          "line": 489,
+          "argument": "pine_branch_transparent_3",
+          "options": "width=0.75\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/pine_branch_transparent_3.png"
+        }
+      ],
+      "tex_spec": "width=0.75\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I04"
+    },
+    {
+      "file": "pictures/linographs_150dpi/naturmort8.png",
+      "name": "naturmort8.png",
+      "width_px": 3198,
+      "height_px": 2134,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 4551127,
+      "sha256": "831013c3cfa47cd95d02aa1c0f1bc80ffdcae0884439b77299ce7bb48bba638b",
+      "ratio_exact": "1599:1067",
+      "calls": [
+        {
+          "file": "main.tex",
+          "line": 509,
+          "argument": "naturmort8",
+          "options": "width=0.99\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/naturmort8.png"
+        }
+      ],
+      "tex_spec": "width=0.99\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I05"
+    },
+    {
+      "file": "pictures/disign/__karjala_black_vert.png",
+      "name": "__karjala_black_vert.png",
+      "width_px": 1330,
+      "height_px": 9780,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        89.9922,
+        89.9922
+      ],
+      "bytes": 26070775,
+      "sha256": "5589f65ca7663c01dad84ecab325ae9327903bc2791227c2109cc1575488d8ce",
+      "ratio_exact": "133:978",
+      "calls": [
+        {
+          "file": "main.tex",
+          "line": 535,
+          "argument": "__karjala_black_vert",
+          "options": "height=0.84\\paperheight",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/disign/__karjala_black_vert.png"
+        }
+      ],
+      "tex_spec": "height=0.84\\paperheight",
+      "scale_only": false,
+      "scale": null,
+      "id": "I06"
+    },
+    {
+      "file": "pictures/linographs_150dpi/kiv_transparent5.png",
+      "name": "kiv_transparent5.png",
+      "width_px": 1562,
+      "height_px": 3202,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 4787307,
+      "sha256": "0fefb14000c2dd1a38fc0a52720f74692530c5c8a632a283a68c0ce3c8bb0c10",
+      "ratio_exact": "781:1601",
+      "calls": [
+        {
+          "file": "main.tex",
+          "line": 537,
+          "argument": "kiv_transparent5",
+          "options": "height=0.84\\paperheight",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/kiv_transparent5.png"
+        }
+      ],
+      "tex_spec": "height=0.84\\paperheight",
+      "scale_only": false,
+      "scale": null,
+      "id": "I07"
+    },
+    {
+      "file": "pictures/disign/__rose_black.png",
+      "name": "__rose_black.png",
+      "width_px": 1112,
+      "height_px": 1113,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        89.9922,
+        89.9922
+      ],
+      "bytes": 40323,
+      "sha256": "e1fa3b12588632da3dc4ab8217ead3e487c48948ab4abdf1eea970256f9e6588",
+      "ratio_exact": "1112:1113",
+      "calls": [
+        {
+          "file": "main.tex",
+          "line": 166,
+          "argument": "__rose_black",
+          "options": "scale=0.12",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/disign/__rose_black.png"
+        },
+        {
+          "file": "main.tex",
+          "line": 174,
+          "argument": "__rose_black",
+          "options": "scale=0.12",
+          "star": false,
+          "phantom": true,
+          "asset": "pictures/disign/__rose_black.png"
+        }
+      ],
+      "tex_spec": "scale=0.12",
+      "scale_only": true,
+      "scale": 0.12,
+      "id": "I08"
+    },
+    {
+      "file": "pictures/linographs_150dpi/railway3.png",
+      "name": "railway3.png",
+      "width_px": 3202,
+      "height_px": 2131,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 3780596,
+      "sha256": "ce4e4c0470257220c84ee99c68b31cfcedbcdd3f699b710ec31b873a25716f10",
+      "ratio_exact": "3202:2131",
+      "calls": [
+        {
+          "file": "суна2023/антарктида.tex",
+          "line": 46,
+          "argument": "railway3",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/railway3.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I09"
+    },
+    {
+      "file": "pictures/linographs_150dpi/wedding.png",
+      "name": "wedding.png",
+      "width_px": 1762,
+      "height_px": 2834,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 3548329,
+      "sha256": "46709b2275627cecedfd11a6a9536c02e6905914da67d8437b0c67860c344fb1",
+      "ratio_exact": "881:1417",
+      "calls": [
+        {
+          "file": "суна2023/платье.tex",
+          "line": 48,
+          "argument": "wedding",
+          "options": "width=\\linewidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/wedding.png"
+        }
+      ],
+      "tex_spec": "width=\\linewidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I10"
+    },
+    {
+      "file": "pictures/linographs_150dpi/bar.png",
+      "name": "bar.png",
+      "width_px": 1311,
+      "height_px": 961,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        299.9994,
+        299.9994
+      ],
+      "bytes": 1358317,
+      "sha256": "9cf613592f903444a12fdc19b5491840c6acd5f12949b047edb0edb13cb0c339",
+      "ratio_exact": "1311:961",
+      "calls": [
+        {
+          "file": "суна2023/пивотека.tex",
+          "line": 45,
+          "argument": "bar",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/bar.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I11"
+    },
+    {
+      "file": "pictures/linographs_150dpi/girl.png",
+      "name": "girl.png",
+      "width_px": 2134,
+      "height_px": 3200,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 3959868,
+      "sha256": "24eed12e1e5f8868c079ad6eed9aa4f6b6e6fc8609ce2e416caa3da58050b36b",
+      "ratio_exact": "1067:1600",
+      "calls": [
+        {
+          "file": "суна2023/пивотека.tex",
+          "line": 182,
+          "argument": "girl",
+          "options": "width=0.48\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/girl.png"
+        }
+      ],
+      "tex_spec": "width=0.48\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I12"
+    },
+    {
+      "file": "pictures/linographs_150dpi/map.png",
+      "name": "map.png",
+      "width_px": 2023,
+      "height_px": 2023,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 3824589,
+      "sha256": "8e3ce1bc1f200961611d1230bb0f7096edfddb697d55b885929786286f9033e9",
+      "ratio_exact": "1:1",
+      "calls": [
+        {
+          "file": "суна2023/пивотека.tex",
+          "line": 258,
+          "argument": "map",
+          "options": "width=0.48\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/map.png"
+        }
+      ],
+      "tex_spec": "width=0.48\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I13"
+    },
+    {
+      "file": "pictures/linographs_150dpi/highway.png",
+      "name": "highway.png",
+      "width_px": 3342,
+      "height_px": 1912,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 6256297,
+      "sha256": "ac8353093050f1c7929e6e1f2ab2c18fbe5e57957c29bb4b77e8c18d24a85d33",
+      "ratio_exact": "1671:956",
+      "calls": [
+        {
+          "file": "суна2023/заброска.tex",
+          "line": 90,
+          "argument": "highway",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/highway.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I14"
+    },
+    {
+      "file": "pictures/linographs_150dpi/ladoga.png",
+      "name": "ladoga.png",
+      "width_px": 3398,
+      "height_px": 1946,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 6307550,
+      "sha256": "8bf9c19e78a558ae8ce88c08857990e1b1f8376e4ae68ade401b4ce89362dee9",
+      "ratio_exact": "1699:973",
+      "calls": [
+        {
+          "file": "суна2023/ладога.tex",
+          "line": 71,
+          "argument": "ladoga",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/ladoga.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I15"
+    },
+    {
+      "file": "pictures/linographs_150dpi/panoram.png",
+      "name": "panoram.png",
+      "width_px": 3812,
+      "height_px": 1736,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 6453130,
+      "sha256": "d7f3a1506b7be9bd08d87a2a2e0882cd5d106628126e7b0c2060c5fec18d8c74",
+      "ratio_exact": "953:434",
+      "calls": [
+        {
+          "file": "суна2023/ладога.tex",
+          "line": 103,
+          "argument": "panoram",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/panoram.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I16"
+    },
+    {
+      "file": "pictures/linographs_150dpi/republic2.png",
+      "name": "republic2.png",
+      "width_px": 1545,
+      "height_px": 1018,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        72.009,
+        72.009
+      ],
+      "bytes": 1374307,
+      "sha256": "d28db9d973b0e38d1ea073825175a737c8481c5d2333d6290c2961e478d7408d",
+      "ratio_exact": "1545:1018",
+      "calls": [
+        {
+          "file": "суна2023/ладога.tex",
+          "line": 156,
+          "argument": "republic2",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/republic2.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I17"
+    },
+    {
+      "file": "pictures/linographs_150dpi/kivach.png",
+      "name": "kivach.png",
+      "width_px": 2079,
+      "height_px": 3192,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 6478158,
+      "sha256": "31794eb039e69fe3923095e659b78003319c391b316db2b802c94a15a4e47e45",
+      "ratio_exact": "99:152",
+      "calls": [
+        {
+          "file": "суна2023/ладога.tex",
+          "line": 222,
+          "argument": "kivach",
+          "options": "width=\\linewidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/kivach.png"
+        }
+      ],
+      "tex_spec": "width=\\linewidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I18"
+    },
+    {
+      "file": "pictures/linographs_150dpi/ussr.png",
+      "name": "ussr.png",
+      "width_px": 2875,
+      "height_px": 1906,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 4813061,
+      "sha256": "bde6fd4964090b305ffe9fb453773dea3d0ffda46da5120c3672a8c0d4e72e9b",
+      "ratio_exact": "2875:1906",
+      "calls": [
+        {
+          "file": "суна2023/ладога.tex",
+          "line": 317,
+          "argument": "ussr",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/ussr.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I19"
+    },
+    {
+      "file": "pictures/linographs_150dpi/jeep2.png",
+      "name": "jeep2.png",
+      "width_px": 2873,
+      "height_px": 2016,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 11608683,
+      "sha256": "0d3f025ba005a6a4227c7b56bdc1a849bc2f324a12b1d8ca7dc9e07236f7dc79",
+      "ratio_exact": "2873:2016",
+      "calls": [
+        {
+          "file": "суна2023/паджерик.tex",
+          "line": 26,
+          "argument": "jeep2",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/jeep2.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I20"
+    },
+    {
+      "file": "pictures/linographs_150dpi/keelson.png",
+      "name": "keelson.png",
+      "width_px": 3332,
+      "height_px": 1398,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 4275854,
+      "sha256": "5e699d6bd8b8c259b4dc766920d59902059b7ebf90f9d76ca772e503ae959abc",
+      "ratio_exact": "1666:699",
+      "calls": [
+        {
+          "file": "суна2023/паджерик.tex",
+          "line": 140,
+          "argument": "keelson",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/keelson.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I21"
+    },
+    {
+      "file": "pictures/linographs_150dpi/what.png",
+      "name": "what.png",
+      "width_px": 3202,
+      "height_px": 1948,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 6044003,
+      "sha256": "985c3e2241cb9374aeca4f0c45c0b888dd099df30404b6a53f620a1343ef6d90",
+      "ratio_exact": "1601:974",
+      "calls": [
+        {
+          "file": "суна2023/паджерик.tex",
+          "line": 201,
+          "argument": "what",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/what.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I22"
+    },
+    {
+      "file": "pictures/linographs_150dpi/skol.png",
+      "name": "skol.png",
+      "width_px": 3200,
+      "height_px": 1988,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 6241311,
+      "sha256": "1be65432f8730ff47721a2af864068bce9d57da9f5218021c16616995cd9f305",
+      "ratio_exact": "800:497",
+      "calls": [
+        {
+          "file": "суна2023/паджерик.tex",
+          "line": 239,
+          "argument": "skol",
+          "options": "width=0.52\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/skol.png"
+        }
+      ],
+      "tex_spec": "width=0.52\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I23"
+    },
+    {
+      "file": "pictures/linographs_150dpi/okay.png",
+      "name": "okay.png",
+      "width_px": 3408,
+      "height_px": 1877,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5819753,
+      "sha256": "5d28200636ee9212e3626410a12a09dff42f9d7385dc9d7ce08ac7fc3a9deb69",
+      "ratio_exact": "3408:1877",
+      "calls": [
+        {
+          "file": "суна2023/венеция.tex",
+          "line": 60,
+          "argument": "okay",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/okay.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I24"
+    },
+    {
+      "file": "pictures/linographs_150dpi/channel.png",
+      "name": "channel.png",
+      "width_px": 3321,
+      "height_px": 1519,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 4666506,
+      "sha256": "f8217bf47e65e31d15a0c2327d1c4bb79300b92f910d842ab6354c0bd2855fc5",
+      "ratio_exact": "3321:1519",
+      "calls": [
+        {
+          "file": "суна2023/венеция.tex",
+          "line": 97,
+          "argument": "channel",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/channel.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I25"
+    },
+    {
+      "file": "pictures/linographs_150dpi/stoptalk.png",
+      "name": "stoptalk.png",
+      "width_px": 2950,
+      "height_px": 2200,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5708433,
+      "sha256": "bc410d2f715a7d47b0219ad6b85aca4dd2851d0b60dd22384419c85d596e69d9",
+      "ratio_exact": "59:44",
+      "calls": [
+        {
+          "file": "суна2023/венеция.tex",
+          "line": 179,
+          "argument": "stoptalk",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/stoptalk.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I26"
+    },
+    {
+      "file": "pictures/linographs_150dpi/okular.png",
+      "name": "okular.png",
+      "width_px": 3310,
+      "height_px": 1938,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5248213,
+      "sha256": "18d879c96a0063fcf1c777c7811c5e854c06babbe1b016656629f2704c5d8ff0",
+      "ratio_exact": "1655:969",
+      "calls": [
+        {
+          "file": "суна2023/венеция.tex",
+          "line": 213,
+          "argument": "okular",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/okular.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I27"
+    },
+    {
+      "file": "pictures/linographs_150dpi/palatka.png",
+      "name": "palatka.png",
+      "width_px": 2862,
+      "height_px": 2086,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5622235,
+      "sha256": "e5389386f6739e39f29d27b26ad015b76d6e10f93138bfd9ea63f172041ad06d",
+      "ratio_exact": "1431:1043",
+      "calls": [
+        {
+          "file": "суна2023/венеция.tex",
+          "line": 259,
+          "argument": "palatka",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/palatka.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I28"
+    },
+    {
+      "file": "pictures/linographs_150dpi/parus.png",
+      "name": "parus.png",
+      "width_px": 2166,
+      "height_px": 2942,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5586779,
+      "sha256": "e35a13013e890f4c6c5606197c5e69b0996f7679c45e959ab78708b7e1f71e0a",
+      "ratio_exact": "1083:1471",
+      "calls": [
+        {
+          "file": "суна2023/мярандукса.tex",
+          "line": 68,
+          "argument": "parus",
+          "options": "width=0.48\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/parus.png"
+        }
+      ],
+      "tex_spec": "width=0.48\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I29"
+    },
+    {
+      "file": "pictures/linographs_150dpi/tree.png",
+      "name": "tree.png",
+      "width_px": 2134,
+      "height_px": 3200,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5669402,
+      "sha256": "19c0151a47da52356f3b26758c9c6cfabe59acb2c4ea12d5d21e2fb04ae02f7f",
+      "ratio_exact": "1067:1600",
+      "calls": [
+        {
+          "file": "суна2023/мярандукса.tex",
+          "line": 206,
+          "argument": "tree",
+          "options": "width=0.55\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/tree.png"
+        }
+      ],
+      "tex_spec": "width=0.55\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I30"
+    },
+    {
+      "file": "pictures/linographs_150dpi/kayak.png",
+      "name": "kayak.png",
+      "width_px": 3125,
+      "height_px": 2048,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5857527,
+      "sha256": "b729c10f2dcac0025ec970360f1b47784e1291321feee96073c83b35b768656a",
+      "ratio_exact": "3125:2048",
+      "calls": [
+        {
+          "file": "суна2023/мярандукса.tex",
+          "line": 303,
+          "argument": "kayak",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/kayak.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I31"
+    },
+    {
+      "file": "pictures/linographs_150dpi/mountain.png",
+      "name": "mountain.png",
+      "width_px": 3200,
+      "height_px": 1696,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 4136214,
+      "sha256": "a4d737ba43f825e63b3d4dee8fc0dbd05cd8e932dae406bcb926afe6744fcd4c",
+      "ratio_exact": "100:53",
+      "calls": [
+        {
+          "file": "суна2023/мярандукса.tex",
+          "line": 371,
+          "argument": "mountain",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/mountain.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I32"
+    },
+    {
+      "file": "pictures/linographs_150dpi/blueberry.png",
+      "name": "blueberry.png",
+      "width_px": 2134,
+      "height_px": 2134,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 2953094,
+      "sha256": "ebefec966bdd89500d0fee7c112b593c3bcccaab6bccb08b8db9f911fb88b3b3",
+      "ratio_exact": "1:1",
+      "calls": [
+        {
+          "file": "суна2023/мярандукса.tex",
+          "line": 411,
+          "argument": "blueberry",
+          "options": "width=0.48\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/blueberry.png"
+        }
+      ],
+      "tex_spec": "width=0.48\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I33"
+    },
+    {
+      "file": "pictures/linographs_150dpi/uha.png",
+      "name": "uha.png",
+      "width_px": 3282,
+      "height_px": 2079,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 4989123,
+      "sha256": "da304a1f61ad5edbde5daf55793435f86ab49facc8c412f46c9d56ca7c93bad7",
+      "ratio_exact": "1094:693",
+      "calls": [
+        {
+          "file": "суна2023/мярандукса.tex",
+          "line": 582,
+          "argument": "uha",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/uha.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I34"
+    },
+    {
+      "file": "pictures/linographs_150dpi/cross.png",
+      "name": "cross.png",
+      "width_px": 2308,
+      "height_px": 2956,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5376104,
+      "sha256": "ddf62e91bb7438e7b0135c7dd85b24029f28c09dd8d318fa1f96418c7e7a1019",
+      "ratio_exact": "577:739",
+      "calls": [
+        {
+          "file": "суна2023/мярандукса.tex",
+          "line": 659,
+          "argument": "cross",
+          "options": "width=0.55\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/cross.png"
+        }
+      ],
+      "tex_spec": "width=0.55\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I35"
+    },
+    {
+      "file": "pictures/linographs_150dpi/moon.png",
+      "name": "moon.png",
+      "width_px": 3148,
+      "height_px": 1723,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 3639648,
+      "sha256": "29a1266644fd9e100d5a59f9d8ac23218da16f3819e3f67f0305de2e3a0811d4",
+      "ratio_exact": "3148:1723",
+      "calls": [
+        {
+          "file": "суна2023/мярандукса.tex",
+          "line": 796,
+          "argument": "moon.png",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/moon.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I36"
+    },
+    {
+      "file": "pictures/linographs_150dpi/zampolit.png",
+      "name": "zampolit.png",
+      "width_px": 3138,
+      "height_px": 2075,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 6245638,
+      "sha256": "942d6c4b8752637c98b53da2f58629f4d9ec10c67e31f13287ca15700b10f497",
+      "ratio_exact": "3138:2075",
+      "calls": [
+        {
+          "file": "суна2023/нурмис.tex",
+          "line": 120,
+          "argument": "zampolit",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/zampolit.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I37"
+    },
+    {
+      "file": "pictures/linographs_150dpi/rastyazhka.png",
+      "name": "rastyazhka.png",
+      "width_px": 3404,
+      "height_px": 1884,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5859507,
+      "sha256": "3f6f6b7479ad1bfda354643a8d1a5a230e04a7cd869de2a07b42139e048a8af7",
+      "ratio_exact": "851:471",
+      "calls": [
+        {
+          "file": "суна2023/нурмис.tex",
+          "line": 146,
+          "argument": "rastyazhka",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/rastyazhka.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I38"
+    },
+    {
+      "file": "pictures/linographs_150dpi/sturm3.png",
+      "name": "sturm3.png",
+      "width_px": 1537,
+      "height_px": 1023,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        72.009,
+        72.009
+      ],
+      "bytes": 1579987,
+      "sha256": "4f055a03c5b3b86c311b2c94dec1e4c0d221891840e292eea55f25d1a542077a",
+      "ratio_exact": "1537:1023",
+      "calls": [
+        {
+          "file": "суна2023/нурмис.tex",
+          "line": 275,
+          "argument": "sturm3",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/sturm3.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I39"
+    },
+    {
+      "file": "pictures/linographs_150dpi/nurmis2.png",
+      "name": "nurmis2.png",
+      "width_px": 1538,
+      "height_px": 1022,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        72.009,
+        72.009
+      ],
+      "bytes": 1579471,
+      "sha256": "a216a45a9666ff15ce848e379a2c78a55e2dfc1b79b697ec8972bb8fcb715688",
+      "ratio_exact": "769:511",
+      "calls": [
+        {
+          "file": "суна2023/нурмис.tex",
+          "line": 443,
+          "argument": "nurmis2",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/nurmis2.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I40"
+    },
+    {
+      "file": "pictures/linographs_150dpi/island.png",
+      "name": "island.png",
+      "width_px": 3512,
+      "height_px": 1812,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5391696,
+      "sha256": "bb4c9678e3213642a769c3a697eff92b8eb097b8dcda79d80b2333b5857a8158",
+      "ratio_exact": "878:453",
+      "calls": [
+        {
+          "file": "суна2023/нурмис.tex",
+          "line": 557,
+          "argument": "island",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/island.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I41"
+    },
+    {
+      "file": "pictures/linographs_150dpi/valkyria.png",
+      "name": "valkyria.png",
+      "width_px": 2131,
+      "height_px": 3202,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5555975,
+      "sha256": "db0fd7101a7cef3721d7d185f3905fbaa461740ae6a63641a4bce12535e48eb6",
+      "ratio_exact": "2131:3202",
+      "calls": [
+        {
+          "file": "суна2023/нурмис.tex",
+          "line": 655,
+          "argument": "valkyria",
+          "options": "width=0.6\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/valkyria.png"
+        }
+      ],
+      "tex_spec": "width=0.6\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I42"
+    },
+    {
+      "file": "pictures/linographs_150dpi/shurik.png",
+      "name": "shurik.png",
+      "width_px": 1892,
+      "height_px": 2742,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 4666373,
+      "sha256": "9213bb063660c0bfd2dee7cfcd18cd620be43477ffb6f0abb8bacc88c31f0693",
+      "ratio_exact": "946:1371",
+      "calls": [
+        {
+          "file": "суна2023/нурмис.tex",
+          "line": 696,
+          "argument": "shurik",
+          "options": "width=0.6\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/shurik.png"
+        }
+      ],
+      "tex_spec": "width=0.6\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I43"
+    },
+    {
+      "file": "pictures/linographs_150dpi/chalka.png",
+      "name": "chalka.png",
+      "width_px": 3202,
+      "height_px": 2131,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5418342,
+      "sha256": "aebad403bcf75f36fa683dd6258d6f49024d7a3ce431aaa75f13881d30a62657",
+      "ratio_exact": "3202:2131",
+      "calls": [
+        {
+          "file": "суна2023/линдозеро.tex",
+          "line": 43,
+          "argument": "chalka",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/chalka.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I44"
+    },
+    {
+      "file": "pictures/linographs_150dpi/tent.png",
+      "name": "tent.png",
+      "width_px": 3798,
+      "height_px": 1798,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5400994,
+      "sha256": "8258503db8bdf85c5af755cda07a643c5bbf733bf190ff95a53528cf3a3373fd",
+      "ratio_exact": "1899:899",
+      "calls": [
+        {
+          "file": "суна2023/линдозеро.tex",
+          "line": 241,
+          "argument": "tent",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/tent.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I45"
+    },
+    {
+      "file": "pictures/linographs_150dpi/serega2.png",
+      "name": "serega2.png",
+      "width_px": 1536,
+      "height_px": 1024,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        72.009,
+        72.009
+      ],
+      "bytes": 1580500,
+      "sha256": "bf4d671ed6d981e697f1eea1fecb6378e0b493d4f93e289c4c7d9efd0bb08e5c",
+      "ratio_exact": "3:2",
+      "calls": [
+        {
+          "file": "суна2023/линдозеро.tex",
+          "line": 351,
+          "argument": "serega2",
+          "options": "width=0.5\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/serega2.png"
+        }
+      ],
+      "tex_spec": "width=0.5\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I46"
+    },
+    {
+      "file": "pictures/linographs_150dpi/pardon.png",
+      "name": "pardon.png",
+      "width_px": 1973,
+      "height_px": 1777,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 3237129,
+      "sha256": "880c7944fe396149d1972372b691bf6d47a9be1b6307a505904e7afbf53908f0",
+      "ratio_exact": "1973:1777",
+      "calls": [
+        {
+          "file": "суна2023/пороги.tex",
+          "line": 60,
+          "argument": "pardon",
+          "options": "width=0.5\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/pardon.png"
+        }
+      ],
+      "tex_spec": "width=0.5\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I47"
+    },
+    {
+      "file": "pictures/linographs_150dpi/bridge3.png",
+      "name": "bridge3.png",
+      "width_px": 1343,
+      "height_px": 861,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        72.009,
+        72.009
+      ],
+      "bytes": 2321527,
+      "sha256": "c28b220a0d8f24333f18cc8f8a104d5a9f4264f18e7e98c9ede30a2ff6c6f554",
+      "ratio_exact": "1343:861",
+      "calls": [
+        {
+          "file": "суна2023/пороги.tex",
+          "line": 121,
+          "argument": "bridge3",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/bridge3.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I48"
+    },
+    {
+      "file": "pictures/linographs_150dpi/porog.png",
+      "name": "porog.png",
+      "width_px": 3200,
+      "height_px": 2134,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5315651,
+      "sha256": "70b1e55789caa1dc48bb6a0a4edd54dcea31a5ad0925324c09b2ae81c8712c4e",
+      "ratio_exact": "1600:1067",
+      "calls": [
+        {
+          "file": "суна2023/пороги.tex",
+          "line": 154,
+          "argument": "porog",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/porog.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I49"
+    },
+    {
+      "file": "pictures/linographs_150dpi/hardy3.png",
+      "name": "hardy3.png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        72.009,
+        72.009
+      ],
+      "bytes": 1580234,
+      "sha256": "3cd720b8ddc291e10cb08b37451a40b6c457ee7ff238759b4ea5de72abe0a243",
+      "ratio_exact": "4:3",
+      "calls": [
+        {
+          "file": "суна2023/пороги.tex",
+          "line": 232,
+          "argument": "hardy3",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/hardy3.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I50"
+    },
+    {
+      "file": "pictures/linographs_150dpi/wait.png",
+      "name": "wait.png",
+      "width_px": 3202,
+      "height_px": 2131,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 4781419,
+      "sha256": "f44836a79af74a83da25c9f3981b1f38f5e73134f2af2e115eac06d54f10ca23",
+      "ratio_exact": "3202:2131",
+      "calls": [
+        {
+          "file": "суна2023/пороги.tex",
+          "line": 511,
+          "argument": "wait",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/wait.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I51"
+    },
+    {
+      "file": "pictures/linographs_150dpi/turning.png",
+      "name": "turning.png",
+      "width_px": 3819,
+      "height_px": 1788,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 4848601,
+      "sha256": "2f36c51e2e0f90b8038193650bb87166159f99b2a2bdc801bff7bb7f4e9eee5b",
+      "ratio_exact": "1273:596",
+      "calls": [
+        {
+          "file": "суна2023/пороги.tex",
+          "line": 539,
+          "argument": "turning",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/turning.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I52"
+    },
+    {
+      "file": "pictures/linographs_150dpi/radio.png",
+      "name": "radio.png",
+      "width_px": 2134,
+      "height_px": 2134,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 3931489,
+      "sha256": "96d57c56e76ffc63c9f4d4d06e5b07349469b56e3f8dfb3ff02b1fcac9b048cb",
+      "ratio_exact": "1:1",
+      "calls": [
+        {
+          "file": "суна2023/пороги.tex",
+          "line": 574,
+          "argument": "radio",
+          "options": "width=0.46\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/radio.png"
+        }
+      ],
+      "tex_spec": "width=0.46\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I53"
+    },
+    {
+      "file": "pictures/linographs_150dpi/porogexit.png",
+      "name": "porogexit.png",
+      "width_px": 3016,
+      "height_px": 2056,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5900183,
+      "sha256": "61dd6e84eb92901363e7f39410a8882cb176af541cbb184df099b1392560e3b1",
+      "ratio_exact": "377:257",
+      "calls": [
+        {
+          "file": "суна2023/пороги.tex",
+          "line": 687,
+          "argument": "porogexit",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/porogexit.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I54"
+    },
+    {
+      "file": "pictures/linographs_150dpi/rum.png",
+      "name": "rum.png",
+      "width_px": 2127,
+      "height_px": 3208,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5388895,
+      "sha256": "2d069caa910153ba9deffd6fe46b6ed33caea52d4f3a4ed80c67b64f0a1fc323",
+      "ratio_exact": "2127:3208",
+      "calls": [
+        {
+          "file": "суна2023/пороги.tex",
+          "line": 841,
+          "argument": "rum",
+          "options": "width=0.46\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/rum.png"
+        }
+      ],
+      "tex_spec": "width=0.46\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I55"
+    },
+    {
+      "file": "pictures/linographs_150dpi/ruslan.png",
+      "name": "ruslan.png",
+      "width_px": 3138,
+      "height_px": 2056,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 6396820,
+      "sha256": "7a2e493763451966380afb5f50c535d20257b03c193471c06bfc60329021ffba",
+      "ratio_exact": "1569:1028",
+      "calls": [
+        {
+          "file": "суна2023/пороги.tex",
+          "line": 906,
+          "argument": "ruslan",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/ruslan.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I56"
+    },
+    {
+      "file": "pictures/linographs_150dpi/pikefish.png",
+      "name": "pikefish.png",
+      "width_px": 3200,
+      "height_px": 1975,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 6735262,
+      "sha256": "7169758e74f36e01154647724800a75b999a30b5f4bb45eefcde37ca2ff2a049",
+      "ratio_exact": "128:79",
+      "calls": [
+        {
+          "file": "суна2023/пороги.tex",
+          "line": 958,
+          "argument": "pikefish",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/pikefish.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I57"
+    },
+    {
+      "file": "pictures/linographs_150dpi/cigar.png",
+      "name": "cigar.png",
+      "width_px": 3021,
+      "height_px": 2046,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5511856,
+      "sha256": "b3952a819c1356c2cc5b685c789b4e11cd551c897bdf1c70935dbd07dcb37a27",
+      "ratio_exact": "1007:682",
+      "calls": [
+        {
+          "file": "суна2023/пороги.tex",
+          "line": 1019,
+          "argument": "cigar",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/cigar.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I58"
+    },
+    {
+      "file": "pictures/linographs_150dpi/cheranga.png",
+      "name": "cheranga.png",
+      "width_px": 2134,
+      "height_px": 1194,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 2535836,
+      "sha256": "34041bd8e49e8ec69370fe16533e74ae69af6877ce9b6cdd069e88d7db8cf414",
+      "ratio_exact": "1067:597",
+      "calls": [
+        {
+          "file": "суна2023/пороги.tex",
+          "line": 1082,
+          "argument": "cheranga",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/cheranga.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I59"
+    },
+    {
+      "file": "pictures/linographs_150dpi/porridge.png",
+      "name": "porridge.png",
+      "width_px": 2134,
+      "height_px": 2134,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 3842945,
+      "sha256": "538e96782eff69e541b1ecb4613fcbc9e2f0b901bcbc48551ac86127d4302515",
+      "ratio_exact": "1:1",
+      "calls": [
+        {
+          "file": "суна2023/черанга.tex",
+          "line": 18,
+          "argument": "porridge",
+          "options": "width=0.45\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/porridge.png"
+        }
+      ],
+      "tex_spec": "width=0.45\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I60"
+    },
+    {
+      "file": "pictures/linographs_150dpi/rubanuli3.png",
+      "name": "rubanuli3.png",
+      "width_px": 1779,
+      "height_px": 884,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        72.009,
+        72.009
+      ],
+      "bytes": 1580364,
+      "sha256": "c410dda4995a71fb03341a9cf8820e22c6cce430f2949ae58e5dafe665acedef",
+      "ratio_exact": "1779:884",
+      "calls": [
+        {
+          "file": "суна2023/черанга.tex",
+          "line": 122,
+          "argument": "rubanuli3",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/rubanuli3.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I61"
+    },
+    {
+      "file": "pictures/linographs_150dpi/finished.png",
+      "name": "finished.png",
+      "width_px": 3354,
+      "height_px": 2036,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 4992329,
+      "sha256": "902589807844b7b89fa3f75416f58a1255b15cd7bbabec0444e26f106e7b5a7a",
+      "ratio_exact": "1677:1018",
+      "calls": [
+        {
+          "file": "суна2023/черанга.tex",
+          "line": 260,
+          "argument": "finished",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/finished.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I62"
+    },
+    {
+      "file": "pictures/linographs_150dpi/coffee.png",
+      "name": "coffee.png",
+      "width_px": 2619,
+      "height_px": 2069,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5141358,
+      "sha256": "21340ef190e8e09efa95605423c0192da13a04aa1e91c064f8cac7fc50a57c1b",
+      "ratio_exact": "2619:2069",
+      "calls": [
+        {
+          "file": "суна2023/лавалампи.tex",
+          "line": 22,
+          "argument": "coffee",
+          "options": "width=0.47\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/coffee.png"
+        }
+      ],
+      "tex_spec": "width=0.47\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I63"
+    },
+    {
+      "file": "pictures/linographs_150dpi/pancakes.png",
+      "name": "pancakes.png",
+      "width_px": 2131,
+      "height_px": 3202,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5161579,
+      "sha256": "6c3c6331c60cae0404adca3cd59591c291ed80b8f97decfe381a9de1dad51254",
+      "ratio_exact": "2131:3202",
+      "calls": [
+        {
+          "file": "суна2023/лавалампи.tex",
+          "line": 46,
+          "argument": "pancakes",
+          "options": "width=0.56\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/pancakes.png"
+        }
+      ],
+      "tex_spec": "width=0.56\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I64"
+    },
+    {
+      "file": "pictures/linographs_150dpi/kompot.png",
+      "name": "kompot.png",
+      "width_px": 2134,
+      "height_px": 1734,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 3835124,
+      "sha256": "690d0498765361d2e13c2141caaf33d4b57b2ed7efbbb5ef2f56d01ba816400c",
+      "ratio_exact": "1067:867",
+      "calls": [
+        {
+          "file": "суна2023/лавалампи.tex",
+          "line": 86,
+          "argument": "kompot",
+          "options": "width=0.49\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/kompot.png"
+        }
+      ],
+      "tex_spec": "width=0.49\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I65"
+    },
+    {
+      "file": "pictures/linographs_150dpi/smoke.png",
+      "name": "smoke.png",
+      "width_px": 2131,
+      "height_px": 3202,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 4846127,
+      "sha256": "b4ceea9279449a4328d8a67a663258a895a097a2700a4694ef8d5dc842de6319",
+      "ratio_exact": "2131:3202",
+      "calls": [
+        {
+          "file": "суна2023/лавалампи.tex",
+          "line": 174,
+          "argument": "smoke",
+          "options": "width=0.56\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/smoke.png"
+        }
+      ],
+      "tex_spec": "width=0.56\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I66"
+    },
+    {
+      "file": "pictures/linographs_150dpi/mushrooms.png",
+      "name": "mushrooms.png",
+      "width_px": 3000,
+      "height_px": 2000,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 6170696,
+      "sha256": "2b0d3dbfae1f33a66e93cba074c3fc8e0dd3852609e7da042c0ff1d565d00e92",
+      "ratio_exact": "3:2",
+      "calls": [
+        {
+          "file": "суна2023/лавалампи.tex",
+          "line": 231,
+          "argument": "mushrooms",
+          "options": "width=0.56\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/mushrooms.png"
+        }
+      ],
+      "tex_spec": "width=0.56\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I67"
+    },
+    {
+      "file": "pictures/linographs_150dpi/pleasure.png",
+      "name": "pleasure.png",
+      "width_px": 3202,
+      "height_px": 2131,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 4588286,
+      "sha256": "05990cb1125dc072ca71bd9710ccf18620aa427722f4d12b9dda3aeba536b0ef",
+      "ratio_exact": "3202:2131",
+      "calls": [
+        {
+          "file": "суна2023/лавалампи.tex",
+          "line": 284,
+          "argument": "pleasure",
+          "options": "width=0.56\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/pleasure.png"
+        }
+      ],
+      "tex_spec": "width=0.56\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I68"
+    },
+    {
+      "file": "pictures/linographs_150dpi/pasha.png",
+      "name": "pasha.png",
+      "width_px": 2131,
+      "height_px": 3202,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 4923048,
+      "sha256": "33d08ba52968196a10187f3d51755488716da792c04eed5f299d8e8c79493ffe",
+      "ratio_exact": "2131:3202",
+      "calls": [
+        {
+          "file": "суна2023/лавалампи.tex",
+          "line": 315,
+          "argument": "pasha",
+          "options": "width=0.48\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/pasha.png"
+        }
+      ],
+      "tex_spec": "width=0.48\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I69"
+    },
+    {
+      "file": "pictures/linographs_150dpi/borsch.png",
+      "name": "borsch.png",
+      "width_px": 2198,
+      "height_px": 3106,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5171075,
+      "sha256": "60380ec31d3cab02ed5e8839b1d034e902dcd0a7f07ab0b18d8664529114d6c7",
+      "ratio_exact": "1099:1553",
+      "calls": [
+        {
+          "file": "суна2023/лавалампи.tex",
+          "line": 372,
+          "argument": "borsch",
+          "options": "width=0.48\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/borsch.png"
+        }
+      ],
+      "tex_spec": "width=0.48\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I70"
+    },
+    {
+      "file": "pictures/linographs_150dpi/lopatim.png",
+      "name": "lopatim.png",
+      "width_px": 2490,
+      "height_px": 2179,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 4449404,
+      "sha256": "c856e3caa6ccd254ca921538e09f481fff8bef13eafde1700429ad57778d66a3",
+      "ratio_exact": "2490:2179",
+      "calls": [
+        {
+          "file": "суна2023/вмордувинд.tex",
+          "line": 102,
+          "argument": "lopatim",
+          "options": "width=0.57\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/lopatim.png"
+        }
+      ],
+      "tex_spec": "width=0.57\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I71"
+    },
+    {
+      "file": "pictures/linographs_150dpi/girvas1.png",
+      "name": "girvas1.png",
+      "width_px": 2102,
+      "height_px": 2864,
+      "mode": "LA",
+      "alpha": true,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 5801466,
+      "sha256": "8c0b439c0a6b25417ba56d777f444a736beb43531369e857d2dc35b45679efce",
+      "ratio_exact": "1051:1432",
+      "calls": [
+        {
+          "file": "суна2023/вмордувинд.tex",
+          "line": 148,
+          "argument": "girvas1",
+          "options": "width=0.48\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/girvas1.png"
+        }
+      ],
+      "tex_spec": "width=0.48\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I72"
+    },
+    {
+      "file": "pictures/linographs_150dpi/ges2.png",
+      "name": "ges2.png",
+      "width_px": 1511,
+      "height_px": 1041,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        72.009,
+        72.009
+      ],
+      "bytes": 1580610,
+      "sha256": "8a11612256f763d5e904b3e6ecf162fae810192e42dd394b356b6ba2ce84f5d8",
+      "ratio_exact": "1511:1041",
+      "calls": [
+        {
+          "file": "суна2023/выброска.tex",
+          "line": 44,
+          "argument": "ges2",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/ges2.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I73"
+    },
+    {
+      "file": "pictures/linographs_150dpi/karjala2.png",
+      "name": "karjala2.png",
+      "width_px": 1476,
+      "height_px": 1066,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        72.009,
+        72.009
+      ],
+      "bytes": 1581097,
+      "sha256": "b22e27d15e4b02ccdf74f41d548a04818a7f2f999c269398226885d754be4a48",
+      "ratio_exact": "18:13",
+      "calls": [
+        {
+          "file": "суна2023/выброска.tex",
+          "line": 110,
+          "argument": "karjala2",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/karjala2.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I74"
+    },
+    {
+      "file": "pictures/linographs_150dpi/komanda2.png",
+      "name": "komanda2.png",
+      "width_px": 3019,
+      "height_px": 2260,
+      "mode": "L",
+      "alpha": false,
+      "dpi_metadata": [
+        150.01239999999999,
+        150.01239999999999
+      ],
+      "bytes": 4638635,
+      "sha256": "19269f925017f702f536510b4640552145a7830f530f945f4bff310d9d4d75b1",
+      "ratio_exact": "3019:2260",
+      "calls": [
+        {
+          "file": "epilog.tex",
+          "line": 160,
+          "argument": "komanda2",
+          "options": "width=1.0\\textwidth",
+          "star": false,
+          "phantom": false,
+          "asset": "pictures/linographs_150dpi/komanda2.png"
+        }
+      ],
+      "tex_spec": "width=1.0\\textwidth",
+      "scale_only": false,
+      "scale": null,
+      "id": "I75"
+    }
+  ],
+  "placements": [
+    {
+      "file": "pictures/disign/__karjala_black.png",
+      "page": 1,
+      "page_occurrence": 1,
+      "xref": 12,
+      "width_mm": 115.95619735717773,
+      "height_mm": 15.769095611572265,
+      "x_mm": 16.022108268737792,
+      "y_mm": 48.96740298800998,
+      "width_pt": 328.6947326660156,
+      "height_pt": 44.699798583984375,
+      "ppi_x": 2142.291707228214,
+      "ppi_y": 2142.291532255587
+    },
+    {
+      "file": "pictures/disign/__karjala_black.png",
+      "page": 1,
+      "page_occurrence": 2,
+      "xref": 12,
+      "width_mm": 115.95619735717773,
+      "height_mm": 15.769095611572265,
+      "x_mm": 16.022108268737792,
+      "y_mm": 102.01847144232855,
+      "width_pt": 328.6947326660156,
+      "height_pt": 44.699798583984375,
+      "ppi_x": 2142.291707228214,
+      "ppi_y": 2142.291532255587
+    },
+    {
+      "file": "pictures/disign/__maska_black.png",
+      "page": 1,
+      "page_occurrence": 3,
+      "xref": 15,
+      "width_mm": 13.848842451307508,
+      "height_mm": 9.538275056415133,
+      "x_mm": 67.07575611538357,
+      "y_mm": 171.56021075778537,
+      "width_pt": 39.256561279296875,
+      "height_pt": 27.037630081176758,
+      "ppi_x": 553.8946685956254,
+      "ppi_y": 553.8946999066347
+    },
+    {
+      "file": "pictures/linographs_150dpi/pine3.png",
+      "page": 5,
+      "page_occurrence": 1,
+      "xref": 35,
+      "width_mm": 118.00029093424479,
+      "height_mm": 78.53890762329101,
+      "x_mm": 15.00011127259996,
+      "y_mm": 107.46214218139647,
+      "width_pt": 334.489013671875,
+      "height_pt": 222.62997436523438,
+      "ppi_x": 330.84494699894236,
+      "ppi_y": 330.8449377044084
+    },
+    {
+      "file": "pictures/linographs_150dpi/pine_branch_transparent_3.png",
+      "page": 6,
+      "page_occurrence": 1,
+      "xref": 41,
+      "width_mm": 88.50021820068359,
+      "height_mm": 122.31737238566079,
+      "x_mm": 15.00011127259996,
+      "y_mm": 31.29442918565538,
+      "width_pt": 250.86676025390625,
+      "height_pt": 346.7264099121094,
+      "ppi_x": 282.4128630205676,
+      "ppi_y": 282.41286847696847
+    },
+    {
+      "file": "pictures/linographs_150dpi/naturmort8.png",
+      "page": 8,
+      "page_occurrence": 1,
+      "xref": 49,
+      "width_mm": 116.820927090115,
+      "height_mm": 77.95367741054957,
+      "x_mm": 15.00011127259996,
+      "y_mm": 65.0229313744439,
+      "width_pt": 331.14593505859375,
+      "height_pt": 220.97105407714844,
+      "ppi_x": 695.3308968121803,
+      "ppi_y": 695.3308913770956
+    },
+    {
+      "file": "pictures/disign/__karjala_black_vert.png",
+      "page": 10,
+      "page_occurrence": 1,
+      "xref": 96,
+      "width_mm": 23.988910420735674,
+      "height_mm": 176.39965481228296,
+      "x_mm": 19.1304322136773,
+      "y_mm": 16.801213921440972,
+      "width_pt": 68.00006103515625,
+      "height_pt": 500.030517578125,
+      "ppi_x": 1408.2340301208226,
+      "ppi_y": 1408.2340482148306
+    },
+    {
+      "file": "pictures/linographs_150dpi/kiv_transparent5.png",
+      "page": 10,
+      "page_occurrence": 2,
+      "xref": 99,
+      "width_mm": 86.05130437215169,
+      "height_mm": 176.39965481228296,
+      "x_mm": 42.81910794576009,
+      "y_mm": 16.801213921440972,
+      "width_pt": 243.92495727539062,
+      "height_pt": 500.030517578125,
+      "ppi_x": 461.05983272973765,
+      "ppi_y": 461.0598591394568
+    },
+    {
+      "file": "pictures/disign/__rose_black.png",
+      "page": 15,
+      "page_occurrence": 1,
+      "xref": 126,
+      "width_mm": 37.661460876464844,
+      "height_mm": 37.695327779981824,
+      "x_mm": 90.76971791585285,
+      "y_mm": 18.5554484685262,
+      "width_pt": 106.75689697265625,
+      "height_pt": 106.85289764404297,
+      "ppi_x": 749.9655972626,
+      "ppi_y": 749.9656234588559
+    },
+    {
+      "file": "pictures/linographs_150dpi/railway3.png",
+      "page": 17,
+      "page_occurrence": 1,
+      "xref": 134,
+      "width_mm": 118.00029093424479,
+      "height_mm": 78.53173751831054,
+      "x_mm": 15.00011127259996,
+      "y_mm": 20.00227822197808,
+      "width_pt": 334.489013671875,
+      "height_pt": 222.60964965820312,
+      "ppi_x": 689.2423684389157,
+      "ppi_y": 689.2423587008959
+    },
+    {
+      "file": "pictures/disign/__rose_black.png",
+      "page": 23,
+      "page_occurrence": 1,
+      "xref": 126,
+      "width_mm": 37.661460876464844,
+      "height_mm": 37.695327779981824,
+      "x_mm": 90.76971791585285,
+      "y_mm": 18.5554484685262,
+      "width_pt": 106.75689697265625,
+      "height_pt": 106.85289764404297,
+      "ppi_x": 749.9655972626,
+      "ppi_y": 749.9656234588559
+    },
+    {
+      "file": "pictures/linographs_150dpi/wedding.png",
+      "page": 24,
+      "page_occurrence": 1,
+      "xref": 161,
+      "width_mm": 56.63963063557942,
+      "height_mm": 91.09915517171223,
+      "x_mm": 76.36051453484428,
+      "y_mm": 53.36653154161241,
+      "width_pt": 160.55328369140625,
+      "height_pt": 258.23382568359375,
+      "ppi_x": 790.1675822703245,
+      "ppi_y": 790.1675911737991
+    },
+    {
+      "file": "pictures/disign/__rose_black.png",
+      "page": 29,
+      "page_occurrence": 1,
+      "xref": 126,
+      "width_mm": 37.661460876464844,
+      "height_mm": 37.695327779981824,
+      "x_mm": 90.76971791585285,
+      "y_mm": 18.5554484685262,
+      "width_pt": 106.75689697265625,
+      "height_pt": 106.85289764404297,
+      "ppi_x": 749.9655972626,
+      "ppi_y": 749.9656234588559
+    },
+    {
+      "file": "pictures/linographs_150dpi/bar.png",
+      "page": 31,
+      "page_occurrence": 1,
+      "xref": 186,
+      "width_mm": 118.00030170016818,
+      "height_mm": 86.49754651387532,
+      "x_mm": 15.00011127259996,
+      "y_mm": 20.002197477552624,
+      "width_pt": 334.4890441894531,
+      "height_pt": 245.1898956298828,
+      "ppi_x": 282.1975835673015,
+      "ppi_y": 282.1975996288451
+    },
+    {
+      "file": "pictures/linographs_150dpi/girl.png",
+      "page": 37,
+      "page_occurrence": 1,
+      "xref": 209,
+      "width_mm": 56.63963601854112,
+      "height_mm": 84.93291333516439,
+      "x_mm": 75.18011716206868,
+      "y_mm": 21.673370234171546,
+      "width_pt": 160.5532989501953,
+      "height_pt": 240.7547149658203,
+      "ppi_x": 956.990613115104,
+      "ppi_y": 956.9906036220709
+    },
+    {
+      "file": "pictures/linographs_150dpi/map.png",
+      "page": 39,
+      "page_occurrence": 1,
+      "xref": 219,
+      "width_mm": 56.63963601854112,
+      "height_mm": 56.63963601854112,
+      "x_mm": 75.18011716206868,
+      "y_mm": 21.67033962673611,
+      "width_pt": 160.5532989501953,
+      "height_pt": 160.5532989501953,
+      "ppi_x": 907.212750858414,
+      "ppi_y": 907.212750858414
+    },
+    {
+      "file": "pictures/disign/__rose_black.png",
+      "page": 41,
+      "page_occurrence": 1,
+      "xref": 126,
+      "width_mm": 37.661460876464844,
+      "height_mm": 37.695327779981824,
+      "x_mm": 90.76971791585285,
+      "y_mm": 18.5554484685262,
+      "width_pt": 106.75689697265625,
+      "height_pt": 106.85289764404297,
+      "ppi_x": 749.9655972626,
+      "ppi_y": 749.9656234588559
+    },
+    {
+      "file": "pictures/linographs_150dpi/highway.png",
+      "page": 45,
+      "page_occurrence": 1,
+      "xref": 245,
+      "width_mm": 118.00030170016818,
+      "height_mm": 67.50944519042969,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.999915101793075,
+      "width_pt": 334.4890441894531,
+      "height_pt": 191.3653564453125,
+      "ppi_x": 719.3778217253406,
+      "ppi_y": 719.3778568763097
+    },
+    {
+      "file": "pictures/disign/__rose_black.png",
+      "page": 49,
+      "page_occurrence": 1,
+      "xref": 126,
+      "width_mm": 37.661460876464844,
+      "height_mm": 37.695327779981824,
+      "x_mm": 90.76971791585285,
+      "y_mm": 18.5554484685262,
+      "width_pt": 106.75689697265625,
+      "height_pt": 106.85289764404297,
+      "ppi_x": 749.9655972626,
+      "ppi_y": 749.9656234588559
+    },
+    {
+      "file": "pictures/linographs_150dpi/ladoga.png",
+      "page": 53,
+      "page_occurrence": 1,
+      "xref": 274,
+      "width_mm": 118.00029093424479,
+      "height_mm": 67.57756657070583,
+      "x_mm": 15.00011127259996,
+      "y_mm": 20.000937864515514,
+      "width_pt": 334.489013671875,
+      "height_pt": 191.55845642089844,
+      "ppi_x": 731.4320949267444,
+      "ppi_y": 731.4320788435535
+    },
+    {
+      "file": "pictures/linographs_150dpi/panoram.png",
+      "page": 55,
+      "page_occurrence": 1,
+      "xref": 291,
+      "width_mm": 118.00030170016818,
+      "height_mm": 53.73780517578125,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.99981820848253,
+      "width_pt": 334.4890441894531,
+      "height_pt": 152.32763671875,
+      "ppi_x": 820.5470545831832,
+      "ppi_y": 820.5470963274962
+    },
+    {
+      "file": "pictures/linographs_150dpi/republic2.png",
+      "page": 57,
+      "page_occurrence": 1,
+      "xref": 302,
+      "width_mm": 118.00029093424479,
+      "height_mm": 77.75035218132867,
+      "x_mm": 15.00011127259996,
+      "y_mm": 20.00014118618435,
+      "width_pt": 334.489013671875,
+      "height_pt": 220.3946990966797,
+      "ppi_x": 332.5669766515068,
+      "ppi_y": 332.5669823294957
+    },
+    {
+      "file": "pictures/linographs_150dpi/kivach.png",
+      "page": 59,
+      "page_occurrence": 1,
+      "xref": 310,
+      "width_mm": 59.000145467122394,
+      "height_mm": 90.58607279459635,
+      "x_mm": 74.00008044772677,
+      "y_mm": 91.58627014160156,
+      "width_pt": 167.2445068359375,
+      "height_pt": 256.7794189453125,
+      "ppi_x": 895.024911920366,
+      "ppi_y": 895.0250021749083
+    },
+    {
+      "file": "pictures/linographs_150dpi/ussr.png",
+      "page": 63,
+      "page_occurrence": 1,
+      "xref": 329,
+      "width_mm": 118.00029093424479,
+      "height_mm": 78.22905896504719,
+      "x_mm": 15.00011127259996,
+      "y_mm": 20.000517993503145,
+      "width_pt": 334.489013671875,
+      "height_pt": 221.7516632080078,
+      "ppi_x": 618.8544063903444,
+      "ppi_y": 618.8544338956026
+    },
+    {
+      "file": "pictures/disign/__rose_black.png",
+      "page": 65,
+      "page_occurrence": 1,
+      "xref": 126,
+      "width_mm": 37.661460876464844,
+      "height_mm": 37.695327779981824,
+      "x_mm": 90.76971791585285,
+      "y_mm": 18.5554484685262,
+      "width_pt": 106.75689697265625,
+      "height_pt": 106.85289764404297,
+      "ppi_x": 749.9655972626,
+      "ppi_y": 749.9656234588559
+    },
+    {
+      "file": "pictures/linographs_150dpi/jeep2.png",
+      "page": 67,
+      "page_occurrence": 1,
+      "xref": 345,
+      "width_mm": 118.00030170016818,
+      "height_mm": 82.80146505567762,
+      "x_mm": 15.00011127259996,
+      "y_mm": 20.000098122490776,
+      "width_pt": 334.4890441894531,
+      "height_pt": 234.7128143310547,
+      "ppi_x": 618.4238425544296,
+      "ppi_y": 618.4238402734496
+    },
+    {
+      "file": "pictures/linographs_150dpi/keelson.png",
+      "page": 73,
+      "page_occurrence": 1,
+      "xref": 376,
+      "width_mm": 118.00030170016818,
+      "height_mm": 49.509128104315856,
+      "x_mm": 15.00011127259996,
+      "y_mm": 20.000098122490776,
+      "width_pt": 334.4890441894531,
+      "height_pt": 140.34083557128906,
+      "ppi_x": 717.2252848560248,
+      "ppi_y": 717.2253150001353
+    },
+    {
+      "file": "pictures/linographs_150dpi/what.png",
+      "page": 75,
+      "page_occurrence": 1,
+      "xref": 384,
+      "width_mm": 118.00029093424479,
+      "height_mm": 71.78781238132052,
+      "x_mm": 15.00011127259996,
+      "y_mm": 20.00214903089735,
+      "width_pt": 334.489013671875,
+      "height_pt": 203.49301147460938,
+      "ppi_x": 689.2423684389157,
+      "ppi_y": 689.2423429366777
+    },
+    {
+      "file": "pictures/linographs_150dpi/skol.png",
+      "page": 76,
+      "page_occurrence": 1,
+      "xref": 391,
+      "width_mm": 61.36064953274197,
+      "height_mm": 38.120307223002115,
+      "x_mm": 15.00011127259996,
+      "y_mm": 21.669540256924098,
+      "width_pt": 173.93569946289062,
+      "height_pt": 108.05756378173828,
+      "ppi_x": 1324.6274382514332,
+      "ppi_y": 1324.6273096542823
+    },
+    {
+      "file": "pictures/disign/__rose_black.png",
+      "page": 77,
+      "page_occurrence": 1,
+      "xref": 126,
+      "width_mm": 37.661460876464844,
+      "height_mm": 37.695327779981824,
+      "x_mm": 90.76971791585285,
+      "y_mm": 18.5554484685262,
+      "width_pt": 106.75689697265625,
+      "height_pt": 106.85289764404297,
+      "ppi_x": 749.9655972626,
+      "ppi_y": 749.9656234588559
+    },
+    {
+      "file": "pictures/linographs_150dpi/okay.png",
+      "page": 81,
+      "page_occurrence": 1,
+      "xref": 410,
+      "width_mm": 118.00030170016818,
+      "height_mm": 64.99018681844075,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.9982248518202,
+      "width_pt": 334.4890441894531,
+      "height_pt": 184.22415161132812,
+      "ppi_x": 733.5845650628249,
+      "ppi_y": 733.5845969052076
+    },
+    {
+      "file": "pictures/linographs_150dpi/channel.png",
+      "page": 83,
+      "page_occurrence": 1,
+      "xref": 421,
+      "width_mm": 118.00029093424479,
+      "height_mm": 53.9724323272705,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.998725467258026,
+      "width_pt": 334.489013671875,
+      "height_pt": 152.9927215576172,
+      "ppi_x": 714.8575595208117,
+      "ppi_y": 714.8575362705207
+    },
+    {
+      "file": "pictures/linographs_150dpi/stoptalk.png",
+      "page": 87,
+      "page_occurrence": 1,
+      "xref": 435,
+      "width_mm": 118.00030170016818,
+      "height_mm": 88.00021642049153,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.99988818698459,
+      "width_pt": 334.4890441894531,
+      "height_pt": 249.44943237304688,
+      "ppi_x": 634.9983764481613,
+      "ppi_y": 634.9984383332483
+    },
+    {
+      "file": "pictures/linographs_150dpi/okular.png",
+      "page": 89,
+      "page_occurrence": 1,
+      "xref": 443,
+      "width_mm": 118.00029093424479,
+      "height_mm": 69.08898917304144,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.999403720431857,
+      "width_pt": 334.489013671875,
+      "height_pt": 195.84280395507812,
+      "ppi_x": 712.4897687485357,
+      "ppi_y": 712.4897988695382
+    },
+    {
+      "file": "pictures/linographs_150dpi/palatka.png",
+      "page": 91,
+      "page_occurrence": 1,
+      "xref": 452,
+      "width_mm": 118.00029093424479,
+      "height_mm": 86.00580219692654,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.999699783325195,
+      "width_pt": 334.489013671875,
+      "height_pt": 243.7959747314453,
+      "ppi_x": 616.0561082049272,
+      "ppi_y": 616.0561107107891
+    },
+    {
+      "file": "pictures/disign/__rose_black.png",
+      "page": 95,
+      "page_occurrence": 1,
+      "xref": 126,
+      "width_mm": 37.661460876464844,
+      "height_mm": 37.695327779981824,
+      "x_mm": 90.76971791585285,
+      "y_mm": 18.5554484685262,
+      "width_pt": 106.75689697265625,
+      "height_pt": 106.85289764404297,
+      "ppi_x": 749.9655972626,
+      "ppi_y": 749.9656234588559
+    },
+    {
+      "file": "pictures/linographs_150dpi/parus.png",
+      "page": 99,
+      "page_occurrence": 1,
+      "xref": 481,
+      "width_mm": 56.63963063557942,
+      "height_mm": 76.93158217536077,
+      "x_mm": 75.18011716206868,
+      "y_mm": 21.671938366360134,
+      "width_pt": 160.55328369140625,
+      "height_pt": 218.0737762451172,
+      "ppi_x": 971.3410801348031,
+      "ppi_y": 971.3410004965825
+    },
+    {
+      "file": "pictures/linographs_150dpi/tree.png",
+      "page": 105,
+      "page_occurrence": 1,
+      "xref": 502,
+      "width_mm": 64.90052282545301,
+      "height_mm": 97.32037319607204,
+      "x_mm": 68.09951468573675,
+      "y_mm": 21.670877922905813,
+      "width_pt": 183.96998596191406,
+      "height_pt": 275.8687744140625,
+      "ppi_x": 835.1797125853377,
+      "ppi_y": 835.179699077444
+    },
+    {
+      "file": "pictures/linographs_150dpi/kayak.png",
+      "page": 111,
+      "page_occurrence": 1,
+      "xref": 531,
+      "width_mm": 118.00030170016818,
+      "height_mm": 77.33267203436957,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.999780527750648,
+      "width_pt": 334.4890441894531,
+      "height_pt": 219.21072387695312,
+      "ppi_x": 672.6677716611878,
+      "ppi_y": 672.6678211362035
+    },
+    {
+      "file": "pictures/linographs_150dpi/mountain.png",
+      "page": 115,
+      "page_occurrence": 1,
+      "xref": 545,
+      "width_mm": 118.00029093424479,
+      "height_mm": 62.540153333875864,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.99821408589681,
+      "width_pt": 334.489013671875,
+      "height_pt": 177.2791748046875,
+      "ppi_x": 688.8118610257746,
+      "ppi_y": 688.8118705117708
+    },
+    {
+      "file": "pictures/linographs_150dpi/blueberry.png",
+      "page": 117,
+      "page_occurrence": 1,
+      "xref": 552,
+      "width_mm": 56.63963601854112,
+      "height_mm": 56.63963601854112,
+      "x_mm": 75.18011716206868,
+      "y_mm": 21.67351019117567,
+      "width_pt": 160.5532989501953,
+      "height_pt": 160.5532989501953,
+      "ppi_x": 956.990613115104,
+      "ppi_y": 956.990613115104
+    },
+    {
+      "file": "pictures/linographs_150dpi/uha.png",
+      "page": 121,
+      "page_occurrence": 1,
+      "xref": 567,
+      "width_mm": 118.00030170016818,
+      "height_mm": 74.74790301852755,
+      "x_mm": 15.00011127259996,
+      "y_mm": 20.000814056396482,
+      "width_pt": 334.4890441894531,
+      "height_pt": 211.88381958007812,
+      "ppi_x": 706.4626005094458,
+      "ppi_y": 706.4626279470472
+    },
+    {
+      "file": "pictures/linographs_150dpi/cross.png",
+      "page": 123,
+      "page_occurrence": 1,
+      "xref": 576,
+      "width_mm": 64.90052282545301,
+      "height_mm": 83.1221549987793,
+      "x_mm": 68.09951468573675,
+      "y_mm": 21.674376848008894,
+      "width_pt": 183.96998596191406,
+      "height_pt": 235.62185668945312,
+      "ppi_x": 903.2777772478722,
+      "ppi_y": 903.2778324996824
+    },
+    {
+      "file": "pictures/linographs_150dpi/moon.png",
+      "page": 127,
+      "page_occurrence": 1,
+      "xref": 591,
+      "width_mm": 118.00029093424479,
+      "height_mm": 64.58529120551215,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.999188401963973,
+      "width_pt": 334.489013671875,
+      "height_pt": 183.076416015625,
+      "ppi_x": 677.6186682841059,
+      "ppi_y": 677.6186834977816
+    },
+    {
+      "file": "pictures/disign/__rose_black.png",
+      "page": 129,
+      "page_occurrence": 1,
+      "xref": 126,
+      "width_mm": 37.661460876464844,
+      "height_mm": 37.695327779981824,
+      "x_mm": 90.76971791585285,
+      "y_mm": 18.5554484685262,
+      "width_pt": 106.75689697265625,
+      "height_pt": 106.85289764404297,
+      "ppi_x": 749.9655972626,
+      "ppi_y": 749.9656234588559
+    },
+    {
+      "file": "pictures/linographs_150dpi/zampolit.png",
+      "page": 135,
+      "page_occurrence": 1,
+      "xref": 620,
+      "width_mm": 118.00029093424479,
+      "height_mm": 78.02760162353515,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.997358194986976,
+      "width_pt": 334.489013671875,
+      "height_pt": 221.18060302734375,
+      "ppi_x": 675.4661312184003,
+      "ppi_y": 675.4661030629808
+    },
+    {
+      "file": "pictures/linographs_150dpi/rastyazhka.png",
+      "page": 137,
+      "page_occurrence": 1,
+      "xref": 630,
+      "width_mm": 118.00029093424479,
+      "height_mm": 65.30920804341633,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.99952214558919,
+      "width_pt": 334.489013671875,
+      "height_pt": 185.1284637451172,
+      "ppi_x": 732.7236171661677,
+      "ppi_y": 732.7236301531603
+    },
+    {
+      "file": "pictures/linographs_150dpi/sturm3.png",
+      "page": 143,
+      "page_occurrence": 1,
+      "xref": 651,
+      "width_mm": 118.00029093424479,
+      "height_mm": 78.53890762329101,
+      "x_mm": 15.00011127259996,
+      "y_mm": 20.00111550225152,
+      "width_pt": 334.489013671875,
+      "height_pt": 222.62997436523438,
+      "ppi_x": 330.84494699894236,
+      "ppi_y": 330.8449377044084
+    },
+    {
+      "file": "pictures/linographs_150dpi/nurmis2.png",
+      "page": 151,
+      "page_occurrence": 1,
+      "xref": 681,
+      "width_mm": 118.00029093424479,
+      "height_mm": 78.41111611260307,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.996959855821395,
+      "width_pt": 334.489013671875,
+      "height_pt": 222.26773071289062,
+      "ppi_x": 331.06020070551295,
+      "ppi_y": 331.0602027743311
+    },
+    {
+      "file": "pictures/linographs_150dpi/island.png",
+      "page": 157,
+      "page_occurrence": 1,
+      "xref": 703,
+      "width_mm": 118.00029093424479,
+      "height_mm": 60.88169513278537,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.997912640041772,
+      "width_pt": 334.489013671875,
+      "height_pt": 172.57803344726562,
+      "ppi_x": 755.9710174757877,
+      "ppi_y": 755.9710665023058
+    },
+    {
+      "file": "pictures/linographs_150dpi/valkyria.png",
+      "page": 161,
+      "page_occurrence": 1,
+      "xref": 722,
+      "width_mm": 70.80088941786023,
+      "height_mm": 106.38407491048176,
+      "x_mm": 62.19930958218044,
+      "y_mm": 21.668627844916447,
+      "width_pt": 200.6954345703125,
+      "height_pt": 301.5611572265625,
+      "ppi_x": 764.5016954595744,
+      "ppi_y": 764.5016424538808
+    },
+    {
+      "file": "pictures/linographs_150dpi/shurik.png",
+      "page": 163,
+      "page_occurrence": 1,
+      "xref": 730,
+      "width_mm": 70.80090018378363,
+      "height_mm": 102.60891774495441,
+      "x_mm": 62.19930958218044,
+      "y_mm": 21.673289489746093,
+      "width_pt": 200.69546508789062,
+      "height_pt": 290.85992431640625,
+      "ppi_x": 678.759731518315,
+      "ppi_y": 678.7597172900182
+    },
+    {
+      "file": "pictures/disign/__rose_black.png",
+      "page": 169,
+      "page_occurrence": 1,
+      "xref": 126,
+      "width_mm": 37.661460876464844,
+      "height_mm": 37.695327779981824,
+      "x_mm": 90.76971791585285,
+      "y_mm": 18.5554484685262,
+      "width_pt": 106.75689697265625,
+      "height_pt": 106.85289764404297,
+      "ppi_x": 749.9655972626,
+      "ppi_y": 749.9656234588559
+    },
+    {
+      "file": "pictures/linographs_150dpi/chalka.png",
+      "page": 171,
+      "page_occurrence": 1,
+      "xref": 757,
+      "width_mm": 118.00029093424479,
+      "height_mm": 78.53173751831054,
+      "x_mm": 15.00011127259996,
+      "y_mm": 20.00227822197808,
+      "width_pt": 334.489013671875,
+      "height_pt": 222.60964965820312,
+      "ppi_x": 689.2423684389157,
+      "ppi_y": 689.2423587008959
+    },
+    {
+      "file": "pictures/linographs_150dpi/tent.png",
+      "page": 179,
+      "page_occurrence": 1,
+      "xref": 787,
+      "width_mm": 118.00030170016818,
+      "height_mm": 55.86217486063639,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.999166870117186,
+      "width_pt": 334.4890441894531,
+      "height_pt": 158.34947204589844,
+      "ppi_x": 817.5335029661412,
+      "ppi_y": 817.5335119682401
+    },
+    {
+      "file": "pictures/linographs_150dpi/serega2.png",
+      "page": 185,
+      "page_occurrence": 1,
+      "xref": 809,
+      "width_mm": 59.000145467122394,
+      "height_mm": 39.33343031141493,
+      "x_mm": 71.04979756673177,
+      "y_mm": 21.670323477851017,
+      "width_pt": 167.2445068359375,
+      "height_pt": 111.496337890625,
+      "ppi_x": 661.2593865847437,
+      "ppi_y": 661.2593865847437
+    },
+    {
+      "file": "pictures/disign/__rose_black.png",
+      "page": 189,
+      "page_occurrence": 1,
+      "xref": 126,
+      "width_mm": 37.661460876464844,
+      "height_mm": 37.695327779981824,
+      "x_mm": 90.76971791585285,
+      "y_mm": 18.5554484685262,
+      "width_pt": 106.75689697265625,
+      "height_pt": 106.85289764404297,
+      "ppi_x": 749.9655972626,
+      "ppi_y": 749.9656234588559
+    },
+    {
+      "file": "pictures/linographs_150dpi/pardon.png",
+      "page": 192,
+      "page_occurrence": 1,
+      "xref": 833,
+      "width_mm": 59.000145467122394,
+      "height_mm": 53.13900451660156,
+      "x_mm": 15.00011127259996,
+      "y_mm": 21.67212138705783,
+      "width_pt": 167.2445068359375,
+      "height_pt": 150.6302490234375,
+      "ppi_x": 849.3911261274084,
+      "ppi_y": 849.3911470603251
+    },
+    {
+      "file": "pictures/linographs_150dpi/bridge3.png",
+      "page": 195,
+      "page_occurrence": 1,
+      "xref": 845,
+      "width_mm": 118.00029093424479,
+      "height_mm": 75.65022197299533,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.998784679836696,
+      "width_pt": 334.489013671875,
+      "height_pt": 214.4415740966797,
+      "ppi_x": 289.0857279242548,
+      "ppi_y": 289.08573470949847
+    },
+    {
+      "file": "pictures/linographs_150dpi/porog.png",
+      "page": 197,
+      "page_occurrence": 1,
+      "xref": 852,
+      "width_mm": 118.00029093424479,
+      "height_mm": 78.69144460890027,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.99744970533583,
+      "width_pt": 334.489013671875,
+      "height_pt": 223.06236267089844,
+      "ppi_x": 688.8118610257746,
+      "ppi_y": 688.8118558427046
+    },
+    {
+      "file": "pictures/linographs_150dpi/hardy3.png",
+      "page": 201,
+      "page_occurrence": 1,
+      "xref": 866,
+      "width_mm": 118.00030170016818,
+      "height_mm": 88.50022358364528,
+      "x_mm": 15.00011127259996,
+      "y_mm": 20.00258505079481,
+      "width_pt": 334.4890441894531,
+      "height_pt": 250.8667755126953,
+      "ppi_x": 311.68733867692794,
+      "ppi_y": 311.6873481560057
+    },
+    {
+      "file": "pictures/linographs_150dpi/wait.png",
+      "page": 215,
+      "page_occurrence": 1,
+      "xref": 910,
+      "width_mm": 118.00029093424479,
+      "height_mm": 78.53173751831054,
+      "x_mm": 15.00011127259996,
+      "y_mm": 20.00227822197808,
+      "width_pt": 334.489013671875,
+      "height_pt": 222.60964965820312,
+      "ppi_x": 689.2423684389157,
+      "ppi_y": 689.2423587008959
+    },
+    {
+      "file": "pictures/linographs_150dpi/turning.png",
+      "page": 217,
+      "page_occurrence": 1,
+      "xref": 917,
+      "width_mm": 118.00029093424479,
+      "height_mm": 55.24601414998372,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.999732081095377,
+      "width_pt": 334.489013671875,
+      "height_pt": 156.60287475585938,
+      "ppi_x": 822.053905392948,
+      "ppi_y": 822.0538748135801
+    },
+    {
+      "file": "pictures/linographs_150dpi/radio.png",
+      "page": 219,
+      "page_occurrence": 1,
+      "xref": 924,
+      "width_mm": 54.28092986212836,
+      "height_mm": 54.28092986212836,
+      "x_mm": 77.53985146416558,
+      "y_mm": 21.67248742845323,
+      "width_pt": 153.86720275878906,
+      "height_pt": 153.86720275878906,
+      "ppi_x": 998.5753769818465,
+      "ppi_y": 998.5753769818465
+    },
+    {
+      "file": "pictures/linographs_150dpi/porogexit.png",
+      "page": 223,
+      "page_occurrence": 1,
+      "xref": 938,
+      "width_mm": 118.00030170016818,
+      "height_mm": 80.44051958719889,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.99884927537706,
+      "width_pt": 334.4890441894531,
+      "height_pt": 228.02037048339844,
+      "ppi_x": 649.2051197856456,
+      "ppi_y": 649.2051551630025
+    },
+    {
+      "file": "pictures/linographs_150dpi/rum.png",
+      "page": 229,
+      "page_occurrence": 1,
+      "xref": 957,
+      "width_mm": 54.28092986212836,
+      "height_mm": 81.86799490186903,
+      "x_mm": 76.35945409138996,
+      "y_mm": 21.668762418958874,
+      "width_pt": 153.86720275878906,
+      "height_pt": 232.06675720214844,
+      "ppi_x": 995.2998251360766,
+      "ppi_y": 995.2998127982704
+    },
+    {
+      "file": "pictures/linographs_150dpi/ruslan.png",
+      "page": 231,
+      "page_occurrence": 1,
+      "xref": 965,
+      "width_mm": 118.00029093424479,
+      "height_mm": 77.31313188340928,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.997455088297524,
+      "width_pt": 334.489013671875,
+      "height_pt": 219.15533447265625,
+      "ppi_x": 675.4661312184003,
+      "ppi_y": 675.4661042415546
+    },
+    {
+      "file": "pictures/linographs_150dpi/pikefish.png",
+      "page": 233,
+      "page_occurrence": 1,
+      "xref": 973,
+      "width_mm": 118.00029093424479,
+      "height_mm": 72.82830657958984,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.997767300075953,
+      "width_pt": 334.489013671875,
+      "height_pt": 206.44244384765625,
+      "ppi_x": 688.8118610257746,
+      "ppi_y": 688.8118419337071
+    },
+    {
+      "file": "pictures/linographs_150dpi/cigar.png",
+      "page": 235,
+      "page_occurrence": 1,
+      "xref": 981,
+      "width_mm": 118.00030170016818,
+      "height_mm": 79.91678432888455,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.999059210883246,
+      "width_pt": 334.4890441894531,
+      "height_pt": 226.5357666015625,
+      "ppi_x": 650.2813882203035,
+      "ppi_y": 650.2814200598024
+    },
+    {
+      "file": "pictures/linographs_150dpi/cheranga.png",
+      "page": 237,
+      "page_occurrence": 1,
+      "xref": 989,
+      "width_mm": 118.00030170016818,
+      "height_mm": 66.02266040378146,
+      "x_mm": 15.00011127259996,
+      "y_mm": 20.000092739529077,
+      "width_pt": 334.4890441894531,
+      "height_pt": 187.15084838867188,
+      "ppi_x": 459.35136791199193,
+      "ppi_y": 459.3513774592303
+    },
+    {
+      "file": "pictures/disign/__rose_black.png",
+      "page": 239,
+      "page_occurrence": 1,
+      "xref": 126,
+      "width_mm": 37.661460876464844,
+      "height_mm": 37.695327779981824,
+      "x_mm": 90.76971791585285,
+      "y_mm": 18.5554484685262,
+      "width_pt": 106.75689697265625,
+      "height_pt": 106.85289764404297,
+      "ppi_x": 749.9655972626,
+      "ppi_y": 749.9656234588559
+    },
+    {
+      "file": "pictures/linographs_150dpi/porridge.png",
+      "page": 240,
+      "page_occurrence": 1,
+      "xref": 1000,
+      "width_mm": 53.09977349175347,
+      "height_mm": 53.09977349175347,
+      "x_mm": 16.769998126559784,
+      "y_mm": 21.673956976996525,
+      "width_pt": 150.51904296875,
+      "height_pt": 150.51904296875,
+      "ppi_x": 1020.7877818615922,
+      "ppi_y": 1020.7877818615922
+    },
+    {
+      "file": "pictures/linographs_150dpi/rubanuli3.png",
+      "page": 245,
+      "page_occurrence": 1,
+      "xref": 1017,
+      "width_mm": 118.00029093424479,
+      "height_mm": 58.63533138699001,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.998138724433048,
+      "width_pt": 334.489013671875,
+      "height_pt": 166.21038818359375,
+      "ppi_x": 382.9363439890166,
+      "ppi_y": 382.93635371150975
+    },
+    {
+      "file": "pictures/linographs_150dpi/finished.png",
+      "page": 251,
+      "page_occurrence": 1,
+      "xref": 1036,
+      "width_mm": 118.00029093424479,
+      "height_mm": 71.6304684109158,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.999339124891492,
+      "width_pt": 334.489013671875,
+      "height_pt": 203.0469970703125,
+      "ppi_x": 721.96093183764,
+      "ppi_y": 721.9609357199068
+    },
+    {
+      "file": "pictures/disign/__rose_black.png",
+      "page": 257,
+      "page_occurrence": 1,
+      "xref": 126,
+      "width_mm": 37.661460876464844,
+      "height_mm": 37.695327779981824,
+      "x_mm": 90.76971791585285,
+      "y_mm": 18.5554484685262,
+      "width_pt": 106.75689697265625,
+      "height_pt": 106.85289764404297,
+      "ppi_x": 749.9655972626,
+      "ppi_y": 749.9656234588559
+    },
+    {
+      "file": "pictures/linographs_150dpi/coffee.png",
+      "page": 258,
+      "page_occurrence": 1,
+      "xref": 1060,
+      "width_mm": 55.460282940334736,
+      "height_mm": 43.81341364118788,
+      "x_mm": 16.769998126559784,
+      "y_mm": 21.672027185228135,
+      "width_pt": 157.2102508544922,
+      "height_pt": 124.19550323486328,
+      "ppi_x": 1199.4637689022668,
+      "ppi_y": 1199.4637174446648
+    },
+    {
+      "file": "pictures/linographs_150dpi/pancakes.png",
+      "page": 259,
+      "page_occurrence": 1,
+      "xref": 1064,
+      "width_mm": 66.0798705206977,
+      "height_mm": 99.29035415649413,
+      "x_mm": 65.74014104207356,
+      "y_mm": 21.672568172878687,
+      "width_pt": 187.31301879882812,
+      "height_pt": 281.4529724121094,
+      "ppi_x": 819.1208544067301,
+      "ppi_y": 819.1208571158119
+    },
+    {
+      "file": "pictures/linographs_150dpi/kompot.png",
+      "page": 261,
+      "page_occurrence": 1,
+      "xref": 1072,
+      "width_mm": 57.82079777187771,
+      "height_mm": 46.982780371771916,
+      "x_mm": 74.00008044772677,
+      "y_mm": 21.6727242787679,
+      "width_pt": 163.90147399902344,
+      "height_pt": 133.17953491210938,
+      "ppi_x": 937.4412337555639,
+      "ppi_y": 937.4413274711637
+    },
+    {
+      "file": "pictures/linographs_150dpi/smoke.png",
+      "page": 265,
+      "page_occurrence": 1,
+      "xref": 1086,
+      "width_mm": 66.0798705206977,
+      "height_mm": 99.29035415649413,
+      "x_mm": 65.74014104207356,
+      "y_mm": 21.672568172878687,
+      "width_pt": 187.31301879882812,
+      "height_pt": 281.4529724121094,
+      "ppi_x": 819.1208544067301,
+      "ppi_y": 819.1208571158119
+    },
+    {
+      "file": "pictures/linographs_150dpi/mushrooms.png",
+      "page": 267,
+      "page_occurrence": 1,
+      "xref": 1094,
+      "width_mm": 66.07987590365939,
+      "height_mm": 44.053251499599874,
+      "x_mm": 65.74014104207356,
+      "y_mm": 21.67137584686279,
+      "width_pt": 187.3130340576172,
+      "height_pt": 124.87535858154297,
+      "ppi_x": 1153.1498653401704,
+      "ppi_y": 1153.1498418558592
+    },
+    {
+      "file": "pictures/linographs_150dpi/pleasure.png",
+      "page": 269,
+      "page_occurrence": 1,
+      "xref": 1101,
+      "width_mm": 66.07987590365939,
+      "height_mm": 43.977580515543615,
+      "x_mm": 65.74014104207356,
+      "y_mm": 21.67014045715332,
+      "width_pt": 187.3130340576172,
+      "height_pt": 124.66085815429688,
+      "ppi_x": 1230.7952896064085,
+      "ppi_y": 1230.7953135545733
+    },
+    {
+      "file": "pictures/linographs_150dpi/pasha.png",
+      "page": 270,
+      "page_occurrence": 1,
+      "xref": 1106,
+      "width_mm": 56.63963063557942,
+      "height_mm": 85.10563104417588,
+      "x_mm": 16.18015202416314,
+      "y_mm": 21.669634458753794,
+      "width_pt": 160.55328369140625,
+      "height_pt": 241.2443084716797,
+      "ppi_x": 955.6453563099101,
+      "ppi_y": 955.6453433472988
+    },
+    {
+      "file": "pictures/linographs_150dpi/borsch.png",
+      "page": 272,
+      "page_occurrence": 1,
+      "xref": 1115,
+      "width_mm": 56.63963601854112,
+      "height_mm": 80.03763181898329,
+      "x_mm": 16.18015202416314,
+      "y_mm": 21.674559868706595,
+      "width_pt": 160.5532989501953,
+      "height_pt": 226.87832641601562,
+      "ppi_x": 985.6913625243668,
+      "ppi_y": 985.6913330272765
+    },
+    {
+      "file": "pictures/disign/__rose_black.png",
+      "page": 277,
+      "page_occurrence": 1,
+      "xref": 126,
+      "width_mm": 37.661460876464844,
+      "height_mm": 37.695327779981824,
+      "x_mm": 90.76971791585285,
+      "y_mm": 18.5554484685262,
+      "width_pt": 106.75689697265625,
+      "height_pt": 106.85289764404297,
+      "ppi_x": 749.9655972626,
+      "ppi_y": 749.9656234588559
+    },
+    {
+      "file": "pictures/linographs_150dpi/lopatim.png",
+      "page": 281,
+      "page_occurrence": 1,
+      "xref": 1145,
+      "width_mm": 67.26102689107259,
+      "height_mm": 58.86015078226725,
+      "x_mm": 65.14958708021375,
+      "y_mm": 21.671970664130313,
+      "width_pt": 190.6611785888672,
+      "height_pt": 166.84767150878906,
+      "ppi_x": 940.3067857174584,
+      "ppi_y": 940.3067994972623
+    },
+    {
+      "file": "pictures/linographs_150dpi/girvas1.png",
+      "page": 283,
+      "page_occurrence": 1,
+      "xref": 1153,
+      "width_mm": 56.63963063557942,
+      "height_mm": 77.17217364841036,
+      "x_mm": 75.18011716206868,
+      "y_mm": 21.67052264743381,
+      "width_pt": 160.55328369140625,
+      "height_pt": 218.75576782226562,
+      "ppi_x": 942.6403279978559,
+      "ppi_y": 942.6402880839219
+    },
+    {
+      "file": "pictures/disign/__rose_black.png",
+      "page": 285,
+      "page_occurrence": 1,
+      "xref": 126,
+      "width_mm": 37.661460876464844,
+      "height_mm": 37.695327779981824,
+      "x_mm": 90.76971791585285,
+      "y_mm": 18.5554484685262,
+      "width_pt": 106.75689697265625,
+      "height_pt": 106.85289764404297,
+      "ppi_x": 749.9655972626,
+      "ppi_y": 749.9656234588559
+    },
+    {
+      "file": "pictures/linographs_150dpi/ges2.png",
+      "page": 287,
+      "page_occurrence": 1,
+      "xref": 1170,
+      "width_mm": 118.00029093424479,
+      "height_mm": 81.29603368971082,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.998472468058267,
+      "width_pt": 334.489013671875,
+      "height_pt": 230.44544982910156,
+      "ppi_x": 325.24835062810797,
+      "ppi_y": 325.2483399241965
+    },
+    {
+      "file": "pictures/linographs_150dpi/karjala2.png",
+      "page": 289,
+      "page_occurrence": 1,
+      "xref": 1178,
+      "width_mm": 118.00029093424479,
+      "height_mm": 85.22243054707845,
+      "x_mm": 15.00011127259996,
+      "y_mm": 19.998138724433048,
+      "width_pt": 334.489013671875,
+      "height_pt": 241.5753936767578,
+      "ppi_x": 317.7144708981386,
+      "ppi_y": 317.71447758747615
+    },
+    {
+      "file": "pictures/linographs_150dpi/komanda2.png",
+      "page": 295,
+      "page_occurrence": 1,
+      "xref": 1207,
+      "width_mm": 118.00029093424479,
+      "height_mm": 88.33410538567436,
+      "x_mm": 14.999407450358072,
+      "y_mm": 56.551387744479705,
+      "width_pt": 334.489013671875,
+      "height_pt": 250.39588928222656,
+      "ppi_x": 649.8509401365043,
+      "ppi_y": 649.8509239366738
+    }
+  ],
+  "unused_includegraphics_calls": [
+    {
+      "file": "main.tex",
+      "line": 337,
+      "argument": "len",
+      "options": "",
+      "star": false,
+      "phantom": false,
+      "asset": null
+    }
+  ],
+  "vector_placements": [
+    {
+      "file": "prolog.tex",
+      "line": 53,
+      "ornament": "88",
+      "options": "scale=0.4",
+      "page": 14,
+      "width_mm": 63.761062876383455,
+      "height_mm": 2.2877694871690535,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "суна2023/антарктида.tex",
+      "line": 138,
+      "ornament": "88",
+      "options": "scale=0.4",
+      "page": 22,
+      "width_mm": 63.761062876383455,
+      "height_mm": 2.2877694871690535,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "суна2023/платье.tex",
+      "line": 122,
+      "ornament": "88",
+      "options": "scale=0.4",
+      "page": 28,
+      "width_mm": 63.761062876383455,
+      "height_mm": 2.2877587212456594,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "суна2023/пивотека.tex",
+      "line": 293,
+      "ornament": "88",
+      "options": "scale=0.4",
+      "page": 40,
+      "width_mm": 63.761062876383455,
+      "height_mm": 2.2877587212456594,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "суна2023/заброска.tex",
+      "line": 175,
+      "ornament": "88",
+      "options": "scale=0.4",
+      "page": 48,
+      "width_mm": 63.761062876383455,
+      "height_mm": 2.2877694871690535,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "суна2023/ладога.tex",
+      "line": 345,
+      "ornament": "88",
+      "options": "scale=0.4",
+      "page": 64,
+      "width_mm": 63.761062876383455,
+      "height_mm": 2.288124762641059,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "суна2023/паджерик.tex",
+      "line": 281,
+      "ornament": "88",
+      "options": "scale=0.4",
+      "page": 76,
+      "width_mm": 63.761062876383455,
+      "height_mm": 2.287801784939236,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "суна2023/венеция.tex",
+      "line": 320,
+      "ornament": "88",
+      "options": "scale=0.4",
+      "page": 94,
+      "width_mm": 63.761062876383455,
+      "height_mm": 2.2877587212456594,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "суна2023/мярандукса.tex",
+      "line": 835,
+      "ornament": "88",
+      "options": "scale=0.4",
+      "page": 127,
+      "width_mm": 63.761062876383455,
+      "height_mm": 2.2877587212456594,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "суна2023/нурмис.tex",
+      "line": 833,
+      "ornament": "88",
+      "options": "scale=0.4",
+      "page": 168,
+      "width_mm": 63.761062876383455,
+      "height_mm": 2.2877587212456594,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "суна2023/линдозеро.tex",
+      "line": 455,
+      "ornament": "88",
+      "options": "scale=0.4",
+      "page": 187,
+      "width_mm": 63.761062876383455,
+      "height_mm": 2.288124762641059,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "суна2023/пороги.tex",
+      "line": 1094,
+      "ornament": "88",
+      "options": "scale=0.4",
+      "page": 237,
+      "width_mm": 63.761062876383455,
+      "height_mm": 2.287834082709418,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "суна2023/черанга.tex",
+      "line": 368,
+      "ornament": "88",
+      "options": "scale=0.4",
+      "page": 256,
+      "width_mm": 63.761062876383455,
+      "height_mm": 2.287823316786024,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "суна2023/лавалампи.tex",
+      "line": 445,
+      "ornament": "88",
+      "options": "scale=0.4",
+      "page": 275,
+      "width_mm": 63.761062876383455,
+      "height_mm": 2.2877694871690535,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "суна2023/вмордувинд.tex",
+      "line": 189,
+      "ornament": "88",
+      "options": "scale=0.4",
+      "page": 284,
+      "width_mm": 63.761062876383455,
+      "height_mm": 2.288124762641059,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "суна2023/выброска.tex",
+      "line": 167,
+      "ornament": "88",
+      "options": "scale=0.4",
+      "page": 290,
+      "width_mm": 63.761062876383455,
+      "height_mm": 2.287834082709418,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "epilog.tex",
+      "line": 73,
+      "ornament": "88",
+      "options": "scale=0.4",
+      "page": 294,
+      "width_mm": 63.761062876383455,
+      "height_mm": 2.28781255086263,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "epilog.tex",
+      "line": 163,
+      "ornament": "63",
+      "page": 295,
+      "corner": "top_left",
+      "width_mm": 16.385666773054332,
+      "height_mm": 16.382279544406465,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "epilog.tex",
+      "line": 163,
+      "ornament": "63",
+      "page": 295,
+      "corner": "top_right",
+      "width_mm": 16.385800001356337,
+      "height_mm": 16.382279544406465,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "epilog.tex",
+      "line": 163,
+      "ornament": "63",
+      "page": 295,
+      "corner": "bottom_left",
+      "width_mm": 16.38566542731391,
+      "height_mm": 16.381924268934462,
+      "kind": "painted_bbox"
+    },
+    {
+      "file": "epilog.tex",
+      "line": 163,
+      "ornament": "63",
+      "page": 295,
+      "corner": "bottom_right",
+      "width_mm": 16.385800001356337,
+      "height_mm": 16.381924268934462,
+      "kind": "painted_bbox"
+    }
+  ]
+}
