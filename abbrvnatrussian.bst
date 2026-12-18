@@ -12,6 +12,7 @@ ENTRY
     doi
     edition
     editor
+    editorresponsibility
     howpublished
     institution
     isbn
@@ -203,9 +204,13 @@ FUNCTION {format.responsibility}
 }
 
 FUNCTION {format.editors.resp}
-{ editor empty$
-    { "" }
-    { " / под ред. " editor format.names.direct * }
+{ editorresponsibility empty$
+    { editor empty$
+        { "" }
+        { " / под ред. " editor format.names.direct * }
+      if$
+    }
+    { " / " editorresponsibility * }
   if$
 }
 
@@ -356,7 +361,7 @@ FUNCTION {proceedings}
 FUNCTION {misc}
 { output.bibitem
   format.first.author.inverted 't :=
-  t empty$ not { t write$ " " write$ } { } if$
+  t empty$ not { t add.period$ write$ " " write$ } { } if$
   write.title.italic
   howpublished empty$ not { new.block howpublished write$ } { } if$
   year empty$ not { new.block year write$ } { } if$

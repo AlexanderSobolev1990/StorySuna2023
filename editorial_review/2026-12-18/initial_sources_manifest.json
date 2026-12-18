@@ -1,0 +1,176 @@
+{
+  "commit": "410b3bd47f07bb36e48fdd198491d52a931e1d58",
+  "date": "2026-12-18",
+  "files": {
+    "main.tex": {
+      "sha256": "93b8b8ae3f9423d009c8b3f5d6207f9fe5346922e222b3c33c7ed400c149aaba",
+      "bytes": 20214
+    },
+    "main_x1a.tex": {
+      "sha256": "b283c06d3663393ed348a49093859c53f92186184ad53b6945087eadb3ceb238",
+      "bytes": 606
+    },
+    "main.xmpdata": {
+      "sha256": "162211aaf1590300b9743ca7eb0ae619ea29fb88caeda78ecc59482a0e0c896c",
+      "bytes": 320
+    },
+    "main_x1a.xmpdata": {
+      "sha256": "0121c3b8c35ccd103328602bffa7cb1745abf9afda38425f38ff4e166edd1f87",
+      "bytes": 21
+    },
+    "bibliography.bib": {
+      "sha256": "3b5bce80964aa7274da91d0751b0cb70265d527a59cde02f2dd1b48d9f381436",
+      "bytes": 13863
+    },
+    "abbrvnatrussian.bst": {
+      "sha256": "762ad909b83cf55589bc3cbc3b059c6eb28e4a2c537add8c086c290ddf070e1c",
+      "bytes": 9284
+    },
+    "CMakeLists.txt": {
+      "sha256": "e40fa6a321b33e5e9ae5adae154c2fcf03e3791d05528479ee3cac4b851a5190",
+      "bytes": 1604
+    },
+    "build.sh": {
+      "sha256": "c3bb1747f1b644d58ca07898082d98e00d4f4f01d9c6d528276c6fb44db45718",
+      "bytes": 284
+    },
+    "build_screen.sh": {
+      "sha256": "44063037033f07b34ca7ba838cecc4a621b1ec7628cb2f5fd343e1b0e82d0669",
+      "bytes": 2692
+    },
+    "build_pdfx.sh": {
+      "sha256": "449c9a6c1a7c38d0b3ce4c10c6f86b581f14f07080b3c254d9e2b01293d72bae",
+      "bytes": 2140
+    },
+    "build_all.sh": {
+      "sha256": "99b6c9d0d4451b3e309d4ee836098b01ea51a0d4fb1335e136bf849ad0be75fa",
+      "bytes": 170
+    },
+    "scripts/common.sh": {
+      "sha256": "8323a81ef3a9202e7f1d1909c10714d9bd30e803026ac61e90e8ff24054ef658",
+      "bytes": 553
+    },
+    "coordsvalues.tex": {
+      "sha256": "4d0f556c6fadc3fc26e1e3be4db83d1f641f22f37487d64744adead1d2cce67a",
+      "bytes": 8070
+    },
+    "titlepage.tex": {
+      "sha256": "661889557470126c9e2df4b4c376298326196cb60268fa394a3fea315b64f2c3",
+      "bytes": 1845
+    },
+    "typograph.tex": {
+      "sha256": "0eaf74064e9cccdaebd0869f2d322d21d0e9f1133230db93fc5b9d7e991cd126",
+      "bytes": 5468
+    },
+    "annotation.tex": {
+      "sha256": "50ccca5521cfcadcf6057503a8de7aa9977a1e0cc49e8ae432897ab7837e609e",
+      "bytes": 18742
+    },
+    "посвящается.tex": {
+      "sha256": "593e7babfcfebf2a258834a6d113ea0802348fc8152a00206d9a7a8b79536897",
+      "bytes": 315
+    },
+    "prolog.tex": {
+      "sha256": "bb431bf7d94d57311bf191366ad25276e3dbee60f62349b28c75af6164abe5e1",
+      "bytes": 14231
+    },
+    "суна2023/антарктида.tex": {
+      "sha256": "6bbdba8e2bd320380f1fd46a399e3ef3a4f4d59def8a095f1eb031df39972b44",
+      "bytes": 19638
+    },
+    "суна2023/платье.tex": {
+      "sha256": "c0fa9ef71235dda5b9f6efed6696ba89f497030c5e9a1dfe870d23bffc56a4e3",
+      "bytes": 14220
+    },
+    "суна2023/пивотека.tex": {
+      "sha256": "9b146ffe6178ff230de712f4bd53f25c045e37438b42305134b468273a5c766d",
+      "bytes": 28983
+    },
+    "суна2023/заброска.tex": {
+      "sha256": "373bd2f73029f83d52e5f22c0e8c86e184a95396e764915cf8cccdda3f02418e",
+      "bytes": 19167
+    },
+    "суна2023/ладога.tex": {
+      "sha256": "bd38e7370c71a0e6d094217c6060c3325ba038380ad1b682bdd3654d8c2bf4e9",
+      "bytes": 43887
+    },
+    "суна2023/паджерик.tex": {
+      "sha256": "af6bfb8fa4f978557abbe77a15d62b7b7fc34d8e495a95206086852c87eee27a",
+      "bytes": 32133
+    },
+    "суна2023/венеция.tex": {
+      "sha256": "be921caff0882781296e6464870a5426cf0e1420d66a7af508a4c01aeb9033f8",
+      "bytes": 41287
+    },
+    "суна2023/мярандукса.tex": {
+      "sha256": "61ad6357a9e84ce43f460d8b46bca51775712f7ce3eff577ca6888f194a96f4c",
+      "bytes": 87820
+    },
+    "суна2023/нурмис.tex": {
+      "sha256": "2ce188f18ac73d103e868ad5e136a29aee0d8fc8a1d90ff39d0e925f8d792ad0",
+      "bytes": 99874
+    },
+    "суна2023/линдозеро.tex": {
+      "sha256": "ab6aae2160efaaa774a9c0d4968256d7dd113691dbe607404d35d3b002fcedd7",
+      "bytes": 44190
+    },
+    "суна2023/пороги.tex": {
+      "sha256": "1b28e533b085b3e64bcb059e43793dc5dde54b42d99af41f8989f3fef06bbe69",
+      "bytes": 110447
+    },
+    "суна2023/черанга.tex": {
+      "sha256": "6dc4ca3e4e3256132e95ca9b4bae5d0aa4ef3e8676408f123a8121127cf3a445",
+      "bytes": 42734
+    },
+    "суна2023/лавалампи.tex": {
+      "sha256": "09db3ce27ce0e5e29422c79af725780b2f55bfe6cff1bb2f5e436a3aba8a7a87",
+      "bytes": 41737
+    },
+    "суна2023/вмордувинд.tex": {
+      "sha256": "ce29fee5151a66327421cbdd0517e27288fd744e924688b22e2e687e003ed437",
+      "bytes": 15722
+    },
+    "суна2023/выброска.tex": {
+      "sha256": "7e651bef3e966bb2be02999f2fab6d9ecb4d4ad308b4b49a671325dab1c0be95",
+      "bytes": 16927
+    },
+    "epilog.tex": {
+      "sha256": "dfd5d5facee5b525edea48835001f05cf4bed206c8c4189a147df2d8230579c0",
+      "bytes": 17502
+    },
+    "coordinates.tex": {
+      "sha256": "715b44d2761edbeaa0909fa499634667b80078a7b212a4cd91bbaf0aaee532d4",
+      "bytes": 8932
+    },
+    "lastpage.tex": {
+      "sha256": "dd10f90e667e438cf96484a3549c2780692207b4f84e6098a571863c0297e06d",
+      "bytes": 1655
+    }
+  },
+  "inputs": [
+    "coordsvalues.tex",
+    "titlepage.tex",
+    "typograph.tex",
+    "annotation.tex",
+    "посвящается.tex",
+    "prolog.tex",
+    "суна2023/антарктида.tex",
+    "суна2023/платье.tex",
+    "суна2023/пивотека.tex",
+    "суна2023/заброска.tex",
+    "суна2023/ладога.tex",
+    "суна2023/паджерик.tex",
+    "суна2023/венеция.tex",
+    "суна2023/мярандукса.tex",
+    "суна2023/нурмис.tex",
+    "суна2023/линдозеро.tex",
+    "суна2023/пороги.tex",
+    "суна2023/черанга.tex",
+    "суна2023/лавалампи.tex",
+    "суна2023/вмордувинд.tex",
+    "суна2023/выброска.tex",
+    "epilog.tex",
+    "coordinates.tex",
+    "lastpage.tex"
+  ]
+}

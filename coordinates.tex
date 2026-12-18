@@ -27,7 +27,8 @@
 \subsection*{~Стоянки, ориентиры}
 {
 \small
-\begin{longtable}[c]{>{\raggedright}m{40mm} >{\raggedleft}m{6.0mm}>{\raggedright}p{60mm} }		
+% Account for all column padding and leave enough room for both coordinates.
+\begin{longtable}[c]{@{}>{\raggedright\arraybackslash}m{43mm}>{\centering\arraybackslash}m{4mm}>{\raggedright\arraybackslash}p{\dimexpr\linewidth-49mm-4\tabcolsep\relax}@{}}
 \CoordsSunaTwentythreeStapel & --- & стапель, оз.~Вендюрское\tabularnewline
 \CoordsSunaTwentythreeChanelToSyargozero & --- & канал в Сяргозеро\tabularnewline
 \CoordsSunaTwentythreeSyargozero & --- & стоянка, л.б.\tabularnewline
@@ -77,7 +78,7 @@
 \subsection*{~Пороги}
 {
 \small
-\begin{longtable}[c]{>{\raggedright}m{40mm} >{\raggedleft}m{6.0mm}>{\raggedright}p{65mm} }		
+\begin{longtable}[c]{@{}>{\raggedright\arraybackslash}m{43mm}>{\centering\arraybackslash}m{4mm}>{\raggedright\arraybackslash}p{\dimexpr\linewidth-49mm-4\tabcolsep\relax}@{}}
 \CoordsSunaTwentythreePorogNurmisUzkiy & --- & 1-й порог на р.~Нурмис\tabularnewline
 \CoordsSunaTwentythreePorogNurmisZheskiy & --- & 2-й порог на р.~Нурмис\tabularnewline
 \CoordsSunaTwentythreePorogUjtuzhenkoski & --- & Уйтуженкоски\tabularnewline

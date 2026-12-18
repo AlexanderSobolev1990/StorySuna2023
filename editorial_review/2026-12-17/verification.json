@@ -1,0 +1,200 @@
+{
+  "review_date": "2026-12-17",
+  "source_commit": "c84ba03b4603bc38911ad231559c4b75de5a89ca",
+  "method": "Active TeX sources read first in full; built PDFs checked afterward. All 304 pages reviewed in contact sheets, 18 selected pages at larger scale.",
+  "findings_count": 105,
+  "categories": {
+    "К": 23,
+    "С": 52,
+    "Ф": 21,
+    "В": 9
+  },
+  "normal_build": "./build.sh exit 0; target already up to date; no new TeX compilation",
+  "pdfs": {
+    "StorySuna2023_Sobolev_PDFX-1a.pdf": {
+      "bytes": 277228696,
+      "sha256": "bec7edfa52dc17305eb061079e7d248095994062b6d56656ea52d1176acb58e1"
+    },
+    "StorySuna2023_Sobolev_normal.pdf": {
+      "bytes": 279968362,
+      "sha256": "a34a14582744725359979aa461f5134701cd1e9b247c8d33e52ef2da9591f3eb"
+    },
+    "StorySuna2023_Sobolev_screen.pdf": {
+      "bytes": 36654127,
+      "sha256": "9dc0a5bbfe8aac5289341108a0437b1aa6ae97bcb5a2d3e71cf2311ae5f1a96c"
+    }
+  },
+  "text_comparison": {
+    "pdfx": {
+      "pages": 304,
+      "text_chars": 340242,
+      "normalized_sha256": "2ebf67595ad2d9a1d2bc59eb7a5d66b27757dfcb4ccd3c4486b69b8148750ec9"
+    },
+    "normal": {
+      "pages": 304,
+      "text_chars": 340242,
+      "normalized_sha256": "2ebf67595ad2d9a1d2bc59eb7a5d66b27757dfcb4ccd3c4486b69b8148750ec9"
+    },
+    "screen": {
+      "pages": 304,
+      "text_chars": 340242,
+      "normalized_sha256": "2ebf67595ad2d9a1d2bc59eb7a5d66b27757dfcb4ccd3c4486b69b8148750ec9"
+    }
+  },
+  "pdf_checks": {
+    "pages_per_file": 304,
+    "embedded_fonts_per_file": 13,
+    "outline_entries_per_file": 20,
+    "min_effective_main_image_dpi": 282,
+    "full_pdfx_preflight_performed": false
+  },
+  "tex_log": {
+    "underfull_hbox": 1594,
+    "underfull_vbox": 204,
+    "overfull_hbox": 73,
+    "overfull_vbox": 0,
+    "missing_characters": 0,
+    "undefined_references": 0
+  },
+  "book_source_changes": false,
+  "original_source_manifest": {
+    "commit": "c84ba03b4603bc38911ad231559c4b75de5a89ca",
+    "files": {
+      "main.tex": {
+        "sha256": "e2f1e1bb5c773cd6a79f81f84553de024f0a3ed70f0bf3dfbb30161960c316ca",
+        "bytes": 19885
+      },
+      "titlepage.tex": {
+        "sha256": "661889557470126c9e2df4b4c376298326196cb60268fa394a3fea315b64f2c3",
+        "bytes": 1845
+      },
+      "typograph.tex": {
+        "sha256": "e1aa918f0d7e5bff16a38772f0889e4299054e075fc90ef7cdd48d883b733ebc",
+        "bytes": 3558
+      },
+      "annotation.tex": {
+        "sha256": "91ca45ac8484cdbf0bcf2f6efbc02d23c94394220dfa59ce1d17799409674ff2",
+        "bytes": 18760
+      },
+      "посвящается.tex": {
+        "sha256": "593e7babfcfebf2a258834a6d113ea0802348fc8152a00206d9a7a8b79536897",
+        "bytes": 315
+      },
+      "coordsvalues.tex": {
+        "sha256": "4d0f556c6fadc3fc26e1e3be4db83d1f641f22f37487d64744adead1d2cce67a",
+        "bytes": 8070
+      },
+      "prolog.tex": {
+        "sha256": "bb431bf7d94d57311bf191366ad25276e3dbee60f62349b28c75af6164abe5e1",
+        "bytes": 14231
+      },
+      "суна2023/лавалампи.tex": {
+        "sha256": "b5443e3e837af598dc3b75c67315b0354ee6326e6e91f2f0df6540bd006deaab",
+        "bytes": 41818
+      },
+      "суна2023/пивотека.tex": {
+        "sha256": "7b7d8e3c54ff36a5478202eb8190ee9d3f142911e6a2676631109c2575ae167c",
+        "bytes": 28994
+      },
+      "суна2023/мярандукса.tex": {
+        "sha256": "927f032eb679a78c7376cbff3e6b51dc8a815f05422e760a46d31870e6c8af8a",
+        "bytes": 87846
+      },
+      "суна2023/заброска.tex": {
+        "sha256": "373bd2f73029f83d52e5f22c0e8c86e184a95396e764915cf8cccdda3f02418e",
+        "bytes": 19167
+      },
+      "суна2023/линдозеро.tex": {
+        "sha256": "ab6aae2160efaaa774a9c0d4968256d7dd113691dbe607404d35d3b002fcedd7",
+        "bytes": 44190
+      },
+      "суна2023/венеция.tex": {
+        "sha256": "8d150b0a71f79f076113bb66c74fda861dc164276d2a6888130fe2d0111955ab",
+        "bytes": 41301
+      },
+      "суна2023/платье.tex": {
+        "sha256": "5a155c934d7be6574958eaa720239ff97880709c0956994a1ff69c29a2efc5d5",
+        "bytes": 14255
+      },
+      "суна2023/ладога.tex": {
+        "sha256": "82f29758df7eb0e37f9cc9ed24f8ecbb8d5bf5c3d6133399956edd5c07c8d674",
+        "bytes": 43898
+      },
+      "суна2023/вмордувинд.tex": {
+        "sha256": "6809e8d6514cdd5e9f65aaaa551b4858ebdb2b5e9c2ba73c98e7dbe01321acb5",
+        "bytes": 15743
+      },
+      "суна2023/паджерик.tex": {
+        "sha256": "d2be1ec07f1c391a738c2fabf2bb9dd3c47177377a9342a41468ced96bad5a6a",
+        "bytes": 32161
+      },
+      "суна2023/черанга.tex": {
+        "sha256": "d210b0b0a70e191c0745e7126364a2fa6d06786d5de66cbbcfdb4df23ed8ad20",
+        "bytes": 42748
+      },
+      "суна2023/выброска.tex": {
+        "sha256": "7e651bef3e966bb2be02999f2fab6d9ecb4d4ad308b4b49a671325dab1c0be95",
+        "bytes": 16927
+      },
+      "суна2023/аннотация.tex": {
+        "sha256": "67aaa658fe5627ffdf50fa1dca1e3074d9ff1985877a9fad312aea8cca7ce625",
+        "bytes": 1210
+      },
+      "суна2023/антарктида.tex": {
+        "sha256": "6bbdba8e2bd320380f1fd46a399e3ef3a4f4d59def8a095f1eb031df39972b44",
+        "bytes": 19638
+      },
+      "суна2023/нурмис.tex": {
+        "sha256": "08e705618a7c6ebe5b33aa8e1bc28644a3218c5b293d4e7441b259f1749babbe",
+        "bytes": 99939
+      },
+      "суна2023/пороги.tex": {
+        "sha256": "0984a716f0956f069aa8413abaacb7bdbeffda7e2ccaf50f6d844946b6819fb1",
+        "bytes": 110474
+      },
+      "epilog.tex": {
+        "sha256": "8d2f095bf9225ce24edf9f73cc6e9370b579fe90e12606d56f27a1eadb16a8e8",
+        "bytes": 17486
+      },
+      "coordinates.tex": {
+        "sha256": "f86f6586009b1779c3dec6c9b38b170c4ec394547e0c3acd724026b2dbe1af06",
+        "bytes": 8908
+      },
+      "bibliography.bib": {
+        "sha256": "3b5bce80964aa7274da91d0751b0cb70265d527a59cde02f2dd1b48d9f381436",
+        "bytes": 13863
+      },
+      "lastpage.tex": {
+        "sha256": "dd10f90e667e438cf96484a3549c2780692207b4f84e6098a571863c0297e06d",
+        "bytes": 1655
+      },
+      "abbrvnatrussian.bst": {
+        "sha256": "762ad909b83cf55589bc3cbc3b059c6eb28e4a2c537add8c086c290ddf070e1c",
+        "bytes": 9284
+      },
+      "build.sh": {
+        "sha256": "c3bb1747f1b644d58ca07898082d98e00d4f4f01d9c6d528276c6fb44db45718",
+        "bytes": 284
+      },
+      "build_screen.sh": {
+        "sha256": "44063037033f07b34ca7ba838cecc4a621b1ec7628cb2f5fd343e1b0e82d0669",
+        "bytes": 2692
+      },
+      "build_pdfx.sh": {
+        "sha256": "449c9a6c1a7c38d0b3ce4c10c6f86b581f14f07080b3c254d9e2b01293d72bae",
+        "bytes": 2140
+      },
+      "main_x1a.tex": {
+        "sha256": "b283c06d3663393ed348a49093859c53f92186184ad53b6945087eadb3ceb238",
+        "bytes": 606
+      }
+    }
+  },
+  "limits": [
+    "No real beta-reader interviews; reader responses are modeled.",
+    "No independent field verification of coordinates or specialist rescue-method certification.",
+    "No full independent library-catalog verification of every bibliography field.",
+    "No original copy of Shilov book obtained for exact source comparison.",
+    "No print proof or formal PDF/X conformance preflight."
+  ]
+}
