@@ -38,16 +38,14 @@ for path in sorted(Path(sys.argv[1]).rglob("*")):
         gray.save(path, format="PNG", **options)
 PY
 
-# Копируем исходный .tex файл в папку сборки, чтобы xelatex его увидел
-cp "$ROOT_DIR/$JOB_NAME.tex" "$BUILD_DIR/"
-
 ln -sfn "$PDFX_PICTURES_DIR" "$BUILD_DIR/pictures"
 clean_latex_job "$BUILD_DIR" "$JOB_NAME"
+copy_latex_sources "$ROOT_DIR" "$BUILD_DIR"
 
 run_xelatex() {
 	(
 		cd "$BUILD_DIR"
-		TEXINPUTS="$ROOT_DIR:${TEXINPUTS:-}" \
+		TEXINPUTS=".:${TEXINPUTS:-}" \
 		xelatex \
 			-interaction=nonstopmode \
 			-halt-on-error \

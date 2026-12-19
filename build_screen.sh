@@ -20,12 +20,13 @@ need_cmd python3
 mkdir -p "$BUILD_DIR" "$OUTPUT_DIR"
 ln -sfn "$ROOT_DIR/pictures" "$BUILD_DIR/pictures"
 clean_latex_job "$BUILD_DIR" main
+copy_latex_sources "$ROOT_DIR" "$BUILD_DIR"
 rm -f "$COMPRESSED_PDF"
 
 run_xelatex() {
 	(
 		cd "$BUILD_DIR"
-		TEXINPUTS="$ROOT_DIR:${TEXINPUTS:-}" \
+		TEXINPUTS=".:${TEXINPUTS:-}" \
 		xelatex \
 			-interaction=nonstopmode \
 			-halt-on-error \
