@@ -426,6 +426,34 @@ SmallCapsFeatures={Numbers=OldStyle}]{NewCMMono10-Regular.otf}
 \newcommand{\exldots}{\ifhmode\unskip\fi\mbox{!..}}
 \newcommand{\exldotsit}{\ifhmode\unskip\fi\mbox{\textit{!..}}}
 
+% Разделитель сцен: три звёздочки с полукегельными пробелами.
+\usepackage{needspace}
+\newlength{\scenebreaksep}
+\setlength{\scenebreaksep}{7.5pt} % Одинаковый просвет до и после видимых звёздочек.
+\makeatletter
+\newcommand{\scenebreak}{%
+	\par
+	\Needspace{3\baselineskip}% Не оставлять разделитель без начала новой сцены.
+	\vskip\scenebreaksep
+	\nointerlineskip
+	\hbox to\linewidth{%
+		\hfil\normalfont
+		% Убрать пустое место под приподнятым рисунком символа *.
+		\raisebox{\fontchardp\font`*}%
+			[\dimexpr\fontcharht\font`*+\fontchardp\font`*\relax]%
+			[0pt]{*\enspace*\enspace*}%
+		\hfil
+	}%
+	\nobreak
+	\vskip\scenebreaksep
+	\vskip-\parskip % Компенсировать интервал перед следующим абзацем.
+	\nointerlineskip
+	\nobreak
+	\@afterindenttrue % Сохранить обычную красную строку после разделителя.
+	\@afterheading
+}
+\makeatother
+
 
 \usepackage[authoryear,square]{natbib}
 %\setcitestyle{
